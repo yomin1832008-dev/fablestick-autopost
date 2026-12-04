@@ -1,0 +1,7 @@
+{
+  "instagram": {
+    "ok": false,
+    "error": "Instagram API error on me/assigned_instagram_accounts: {'message': 'Malformed access token [redacted]', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'AxPCMU3-oxCNVnTuV8EHEy7'}",
+    "tries": 1
+  }
+}
