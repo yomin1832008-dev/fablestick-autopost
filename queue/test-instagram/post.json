@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "post_after": "",
+  "platforms": ["instagram"],
+  "instagram": {
+    "caption": "Fablestick autopost test"
+  }
+}
