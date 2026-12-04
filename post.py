@@ -29,8 +29,19 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "")
 SHA = os.environ.get("GITHUB_SHA", "main")
 
 
+def redact(text):
+    """Remove secrets and anything token-like from text before it is logged or saved."""
+    import re
+    text = str(text)
+    for name in ("IG_ACCESS_TOKEN", "YT_REFRESH_TOKEN", "YT_CLIENT_SECRET"):
+        value = os.environ.get(name, "")
+        if len(value) > 8:
+            text = text.replace(value, "[redacted]")
+    return re.sub(r"[A-Za-z0-9_\-]{40,}", "[redacted]", text)
+
+
 def log(msg):
-    print(msg, flush=True)
+    print(redact(msg), flush=True)
 
 
 def now_utc():
@@ -210,7 +221,7 @@ def main():
                     e = RuntimeError(f"Missing GitHub secret {e}")
                 failures += 1
                 tries = state.get(name, {}).get("tries", 0) + 1
-                state[name] = {"ok": False, "error": str(e)[:500], "tries": tries}
+                state[name] = {"ok": False, "error": redact(e)[:500], "tries": tries}
                 log(f"[{folder.name}] {name} FAILED: {e}")
             save_json(state_path, state)
         if all(state.get(n, {}).get("ok") for n in cfg.get("platforms", ["youtube", "instagram"])):
