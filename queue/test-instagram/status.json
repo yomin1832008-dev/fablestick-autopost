@@ -1,7 +1,0 @@
-{
-  "instagram": {
-    "ok": false,
-    "error": "Instagram API error on me/assigned_instagram_accounts: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'A9_pKwtJtLf5deKQfzXYB3y'}",
-    "tries": 1
-  }
-}
