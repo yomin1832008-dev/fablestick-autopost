@@ -1,7 +1,0 @@
-{
-  "instagram": {
-    "ok": false,
-    "error": "Instagram API error on me/assigned_instagram_accounts: {'message': 'Malformed access token AGmbtVp2BsoBTKAOhOYZAFNvazyrvno4i57PzJdmJfD0cB8ZBK67M0AZCub1F4E28sQycIP2QkAOZBFXymZBPvsDJTs2heVlCJm22DKe8YaVoLSDB8A7N1TLZBe3tVESYZAru4Q8g8IYswz7ZAGjidYc6wrUndFg0htpXkeno791cgj4JoAMdinPfjH3Ghh9V25dfcg4gzuCuy6HK1CHzDKVDZAC85eWgLdZA6YJ9PWjAG43KGdBP88wZDZD', 'type': 'OAuthException', 'code': 190, 'fbtrace_id': 'ABm0aerD_-UzR5FbH-Jaufr'}",
-    "tries": 1
-  }
-}
