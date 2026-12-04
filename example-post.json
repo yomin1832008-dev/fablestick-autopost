@@ -1,0 +1,15 @@
+{
+  "approved": false,
+  "post_after": "2026-12-06T19:00:00+05:00",
+  "platforms": ["youtube", "instagram"],
+  "youtube": {
+    "title": "I Survived 30 Days in a Zombie Outbreak #shorts",
+    "description": "Would you have made the same choice?\n\n#stickman #story #shorts",
+    "tags": ["stickman", "story", "animation", "zombie", "shorts"],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "Would you have made the same choice? 🧟\n\n#stickman #animation #storytime"
+  }
+}
