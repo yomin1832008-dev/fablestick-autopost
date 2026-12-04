@@ -1,0 +1,12 @@
+{
+  "approved": true,
+  "post_after": "",
+  "platforms": ["youtube"],
+  "youtube": {
+    "title": "Fablestick autopost test",
+    "description": "Private test upload from the Fablestick autopost workflow.",
+    "tags": ["test"],
+    "privacy": "private",
+    "ai_generated": false
+  }
+}
