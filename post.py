@@ -87,7 +87,7 @@ def post_youtube(folder, cfg):
 
     yt = cfg.get("youtube", {})
     status = {
-        "privacyStatus": yt.get("privacy", "private"),
+        "privacyStatus": yt.get("privacy", "public"),
         "selfDeclaredMadeForKids": False,
         "containsSyntheticMedia": yt.get("ai_generated", True),
     }
@@ -121,7 +121,7 @@ def post_youtube(folder, cfg):
             log("YouTube thumbnail set")
         except Exception as e:  # thumbnail is not worth failing the post
             log(f"YouTube thumbnail skipped: {e}")
-    return f"https://youtu.be/{video_id}"
+    return {"link": f"https://youtu.be/{video_id}", "id": video_id}
 
 
 # ---------------- Instagram ----------------
@@ -180,10 +180,19 @@ def post_instagram(folder, cfg):
     media_id = graph("POST", f"{uid}/media_publish", creation_id=container)["id"]
     link = graph("GET", media_id, fields="permalink").get("permalink", media_id)
     log(f"Instagram published: {link}")
-    return link
+    return {"link": link, "id": media_id}
 
 
 PLATFORMS = {"youtube": post_youtube, "instagram": post_instagram}
+
+
+def notify_done(state):
+    if not state.get("issue") or not os.environ.get("GITHUB_TOKEN"):
+        return
+    import gh
+    links = "\n".join(f"- {k}: {v['link']}" for k, v in state.items() if isinstance(v, dict) and v.get("link"))
+    gh.comment(state["issue"], "Posted:\n" + links)
+    gh.close(state["issue"])
 
 
 def main():
@@ -214,8 +223,8 @@ def main():
                 continue
             log(f"[{folder.name}] posting to {name}")
             try:
-                link = PLATFORMS[name](folder, cfg)
-                state[name] = {"ok": True, "link": link, "at": now_utc().isoformat()}
+                res = PLATFORMS[name](folder, cfg)
+                state[name] = {"ok": True, **res, "at": now_utc().isoformat()}
             except Exception as e:
                 if isinstance(e, KeyError):
                     e = RuntimeError(f"Missing GitHub secret {e}")
@@ -223,6 +232,9 @@ def main():
                 tries = state.get(name, {}).get("tries", 0) + 1
                 state[name] = {"ok": False, "error": redact(e)[:500], "tries": tries}
                 log(f"[{folder.name}] {name} FAILED: {e}")
+                if tries >= MAX_TRIES and state.get("issue") and os.environ.get("GITHUB_TOKEN"):
+                    import gh
+                    gh.comment(state["issue"], f"{name} failed {MAX_TRIES} times, so it stopped trying: {redact(e)[:300]}")
             save_json(state_path, state)
         if all(state.get(n, {}).get("ok") for n in cfg.get("platforms", ["youtube", "instagram"])):
             POSTED.mkdir(exist_ok=True)
@@ -231,6 +243,7 @@ def main():
                 shutil.rmtree(target)
             shutil.move(str(folder), str(target))
             (target / "video.mp4").unlink(missing_ok=True)
+            notify_done(state)
             log(f"[{folder.name}] done, moved to posted/")
     return 1 if failures else 0
 

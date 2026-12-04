@@ -1,0 +1,38 @@
+name: Reel commands (/stop, /fix)
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  command:
+    if: ${{ !github.event.issue.pull_request && github.event.comment.user.login == github.repository_owner }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Apply command
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python command.py
+      - name: Save
+        run: |
+          git config user.name "fablestick-bot"
+          git config user.email "fablestickman@gmail.com"
+          git add -A queue learning || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Reel command from owner [skip ci]"
+            git pull --rebase
+            git push
+          fi

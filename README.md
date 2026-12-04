@@ -41,3 +41,11 @@ Posts Fablestick videos to YouTube and Instagram automatically with GitHub Actio
 - GitHub pauses scheduled workflows after 60 days with no commits. Posting creates commits, so this only matters if you stop posting.
 - Video files stay in git history, so the repo grows over time. After roughly 150 posts, start a fresh repo.
 - Run a post by hand: Actions tab > Post approved videos > Run workflow.
+
+## Daily reel machine (added Dec 2026)
+
+- A daily Claude run makes 2 reels and puts each in `queue/<slug>/` with `"approved": true` and a `post_after` slot.
+- `notify.py` opens a GitHub issue per new reel, so you get an email preview with the video link and caption.
+- Do nothing and it posts at its slot. Reply `/stop` to hold it, or `/fix what to change` to hold it and get a remake.
+- `stats.py` runs daily and saves views and likes to `learning/analytics.json`.
+- `learning/rules.md`, `feedback.md` and `topics.md` are what the daily run learns from.
