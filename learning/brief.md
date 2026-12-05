@@ -25,3 +25,12 @@ Follow the "Motion graphics kit" in rules.md and use more of it than usual: kine
 ## Sound
 - Do NOT use the original meme audio: it is the real child's voice and someone else's recording (copyright, and he is a minor).
 - Instead: the narrator (adult) softly says "Patrick..." as a recurring audio motif (early, mid, and just before the reveal), with the score dipping under it. No child voice, no imitation of the boy.
+
+## Viral levers (Usama: "isko viral krna h kuch bhi krke")
+- Frame 1 (0.0 s): Patrick on screen, big word "PATRICK?" popping in, motion already happening. No intro, no logo.
+- First spoken line under 2 s and ends on a question the viewer needs answered.
+- A tiny detail in the background that rewards a second watch (the shape behind you is visible earlier than the reveal, very faint). Mention nothing about it in narration, so comments point it out.
+- Last 2 s: clean final image that makes people comment ("did you see it?"), no outro card.
+- Length 40-55 s for this reel (shorter = higher completion).
+- Title: lead with "Patrick" and the mystery, e.g. "Patrick Won't Look at the Cabbage. Now I Know Why". Caption first line is a question that invites comments.
+- Cover: Patrick's glowing eyes looking past the camera + "PATRICK?".
