@@ -1,0 +1,37 @@
+{
+  "approved": true,
+  "post_after": "2026-12-06T05:30:00+05:00",
+  "platforms": [
+    "youtube",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "You Counted 4 Days Trapped Underground. You Were Wrong",
+    "description": "A flood traps you in a metro service tunnel. No light, no radio, a watch stopped at 3:14. You count the days by your sleeps.\nA Fablestick stickman survival story.\n\n#shorts #survivalstory #stickman #storytime #psychology",
+    "tags": [
+      "stickman",
+      "stickman animation",
+      "survival story",
+      "trapped underground",
+      "flood",
+      "psychology",
+      "body clock",
+      "time perception",
+      "shorts",
+      "fablestick"
+    ],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "How many days would you have guessed? Tell me your number in the comments.\n\nYou're stuck in Service Tunnel 7 after a flood. No light, no radio, 8 crackers, and a watch that stopped at 3:14. You scratch one line every time you wake up. Four lines, so you think it's day four.\n\nIn total darkness your body clock drifts, and one sleep can stretch way past one night. That's the part a survival story rarely tells you.\n\n#survivalstory #stickmananimation #storytime #psychologyfacts #trappedunderground"
+  },
+  "meta": {
+    "topic": "Trapped in a flooded metro tunnel, counting days by sleeps; in darkness the body clock stretches so 4 sleeps were 11 days; watch stopped at 3:14 pays off at rescue",
+    "genre": "survival",
+    "hook": "You've scratched four lines on this wall. Four days underground.",
+    "why": "Recent trapped-underground and lost-in-the-wild rescues (Nepal flood tunnel, 20-day missing hunter) are trending; original twist uses real time-in-darkness psychology (cave isolation studies)",
+    "score": "concept 8.3/10, script 8.2/10",
+    "slot": "morning"
+  }
+}
