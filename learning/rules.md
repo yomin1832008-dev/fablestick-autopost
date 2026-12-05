@@ -21,6 +21,15 @@ Made with the `stickman-short-reels` skill. Never mix in the Urdu/Hindi cartoon 
 - Vibrant mood colours. Text never overflows its box. Captions never under a text element.
 - Phone safe zones: action y 250-1300, nothing important in the bottom 380 px, right 140 px or top 120 px.
 
+## Motion graphics kit (use on every reel, more on hero reels)
+- Kinetic typography: key words pop in with scale overshoot (0.6 -> 1.1 -> 1.0 in ~0.25 s), never jitter after landing.
+- Animated counters and HUD (days, money, views, battery) that tick up/down with a soft click.
+- Transitions: zoom-punch, whip-pan with motion blur, or a hard cut on a beat; never a plain fade between every scene.
+- Reveal hits: 2-4 frames of glitch/RGB split or static plus a short impact shake, then silence.
+- Depth: parallax background layers, light rays, floating dust/particles, rain or snow where the set fits.
+- Light: vignette, glow on screens/eyes, a colour shift (warm -> cold) as tension rises.
+- Every 2-3 seconds something new moves on screen; first 1.5 s must contain motion, a face/creature and a big word.
+
 ## Sound
 - Narrator am_michael, fast and natural. Other characters different voices.
 - Always the subtle tension score (never no music, never songs). Varied restrained SFX, no spam, nothing childish.
