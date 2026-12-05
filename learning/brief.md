@@ -16,3 +16,12 @@ For: reel 1 of the run on 2026-12-06, slot 2026-12-06 20:30 +05:00. Usama wants 
 
 ## Animation bar for this reel
 Follow the "Motion graphics kit" in rules.md and use more of it than usual: kinetic word pops on every peak, animated counters, a whip-pan or zoom-punch transition between scenes, a glitch/static hit on the reveal, particles or dust in the light, parallax layers, a soft glow on the rabbit's eyes. Patrick must read instantly as a big fluffy rabbit (ears, round body, whiskers, fluffy tail), drawn in the stickman world's style, with idle motion (ear twitch, nose wiggle, breathing).
+
+## Loops for this reel (Usama's order)
+- Idea loop: at least 6 full critique-and-revise rounds, even if it scores 8+ earlier.
+- Script loop: at least 6 full critique-and-rewrite rounds.
+- Render QA loop: after each render, score it 1-10 (hook, motion design, clarity, payoff) and fix; up to 6 renders, stop early only when it scores 9+. Start this reel first so there is time; it must be queued before 19:30.
+
+## Sound
+- Do NOT use the original meme audio: it is the real child's voice and someone else's recording (copyright, and he is a minor).
+- Instead: the narrator (adult) softly says "Patrick..." as a recurring audio motif (early, mid, and just before the reveal), with the score dipping under it. No child voice, no imitation of the boy.
