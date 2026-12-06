@@ -1,0 +1,41 @@
+{
+  "approved": true,
+  "post_after": "2026-12-07T05:30:00+05:00",
+  "platforms": [
+    "youtube",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "The Canary Stopped Singing. The Detector Said Safe.",
+    "description": "December 1986, 400 metres underground: the canary goes quiet but the new gas detector says zero. Who do you trust?\nA Fablestick stickman survival story inspired by the canaries in coal mines, retired 40 years ago this month.\n\n#shorts #canaryinacoalmine #survivalstory #history #stickman",
+    "tags": [
+      "canary in a coal mine",
+      "coal mine",
+      "mine canary",
+      "gas detector",
+      "carbon monoxide",
+      "survival story",
+      "history story",
+      "1986",
+      "stickman animation",
+      "shorts",
+      "fablestick"
+    ],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "Bird or machine: which one would you have trusted? Tell me in the comments.\n\n400 metres underground in December 1986, the canary goes quiet and the brand new gas detector says zero. Twelve men, one ladder, and it's your call.\n\nForty years ago this month, Britain announced that canaries in coal mines would be replaced by electronic detectors. This story is fiction. The canaries were real.\n\n#canaryinacoalmine #survivalstory #historystory #stickmananimation #storytime"
+  },
+  "meta": {
+    "topic": "Last shift before canaries retire (Dec 1986): canary goes quiet, new analog CO detector reads zero; you get 12 men up the ladder; twist: the detector never had batteries",
+    "genre": "history/survival",
+    "hook": "Why did the canary stop singing?",
+    "first_frame": "Canary in a brass cage swinging in a mine headlamp beam, music notes stopping, huge word SILENT? popping in",
+    "length_s": 53.3,
+    "why": "40th anniversary of Britain announcing canaries in mines would be replaced by electronic detectors (30 Dec 1986, ideas4writers December 2026 anniversaries); broad survival stakes did 36x better than niche money on our channel",
+    "tactics": "first-1.5s creature + huge word + spoken question; depth counter 400 to 0; whip-pan cuts; glitch on reveal; silence before reveal; hidden clue (dark PWR light) for rewatch; debatable caption question (bird or machine)",
+    "score": "idea 8.4/10 after 3 rounds, script 8.3/10 after 3 rounds, render QA 8.2/10 (render 2)",
+    "slot": "morning"
+  }
+}
