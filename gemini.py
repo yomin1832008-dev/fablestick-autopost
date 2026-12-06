@@ -68,17 +68,26 @@ def pick(kind):
 
 
 def _post(model, body):
-    r = requests.post(f"{API}/models/{model}:generateContent", headers=_headers(), json=body, timeout=180)
+    print(f"gemini model: {model}", flush=True)
+    r = requests.post(f"{API}/models/{model}:generateContent", headers=_headers(), json=body, timeout=420)
     if r.status_code >= 400:
         raise RuntimeError(f"Gemini {model} error {r.status_code}: {r.text[:300]}")
     return r.json()
 
 
 def text(prompt, as_json=False):
-    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}]}
+    gen = {"thinkingConfig": {"thinkingLevel": "low"}}
     if as_json:
-        body["generationConfig"] = {"responseMimeType": "application/json"}
-    data = _post(pick("text"), body)
+        gen["responseMimeType"] = "application/json"
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": gen}
+    model = pick("text")
+    try:
+        data = _post(model, body)
+    except RuntimeError as e:  # model without thinkingLevel support
+        if "400" not in str(e):
+            raise
+        gen.pop("thinkingConfig")
+        data = _post(model, body)
     parts = data["candidates"][0]["content"]["parts"]
     out = "".join(p.get("text", "") for p in parts)
     return json.loads(out) if as_json else out
