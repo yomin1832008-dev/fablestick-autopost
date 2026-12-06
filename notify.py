@@ -82,6 +82,8 @@ def main():
             "- `/stop` to hold it",
             "- `/fix what to change` to hold it and get a remade version",
             "- `/cover ai` to use the Gemini cover",
+            "- `/approve` to post it now",
+            "- also anywhere: `/status`, `/lessons`, `/report`, `/idea <your idea>`, `/run short|long`, `/bank`",
             f"<!-- slug:{folder.name} -->",
         ]
         kind = "Long video" if cfg.get("meta", {}).get("format") == "long" else "Reel"

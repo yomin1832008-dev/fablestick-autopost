@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "fablestick-bot"
           git config user.email "fablestickman@gmail.com"
-          git add -A queue learning || true
+          git add -A queue learning state || true
           if ! git diff --cached --quiet; then
             git commit -m "Reel command from owner [skip ci]"
             git pull --rebase
