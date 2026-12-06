@@ -14,11 +14,18 @@ Their format, in short:
 - NEVER TAKE: their titles, scripts, character (they use "Leo"), their colours/look (amber and plum noir), thumbnails or music. Our hero is "you", drawn in the Fablestick stickman style with our own palette, sets and motion kit. Every film is a new idea checked against their video list so it is not a near-copy (YouTube inauthentic and reused content rules).
 
 ## Our long-form rules
-- 16:9, 1920x1080, 30 fps (long renders), H.264, -14 LUFS. Narrator am_michael. Tension score, varied restrained SFX.
+- 16:9, 1920x1080, 60 fps, H.264, -14 LUFS. Hero drawn exactly as learning/character.md says. Narrator am_michael. Tension score, varied restrained SFX.
 - 8-10 minutes, 5-7 chapters, each chapter a mini peak; first 30 s must state the trait, show it, and promise the cost ("but on day three, it starts taking something from you").
 - All Fablestick rules from rules.md apply (story clarity, realistic motion, arm QA, detailed sets, no jitter, motion graphics kit, no loop endings).
 - Thumbnail (cover.jpg 1280x720): the hero mid-action showing the trait, ONE big number ("10x", "500"), 2-4 words max, high contrast, readable on a phone.
 - Title under 60 chars: "What If You Had <number> <trait>?" or a sharper first-person hook. Description: 2-line hook, chapters with timestamps, 3 hashtags.
+
+## Sound design (premium)
+- Score: subtle tension bed that rises and falls with the chapters, dips under every reveal, a different motif per chapter. No songs.
+- SFX layered, not single beeps: every impact = low thump + mid hit + high detail; whooshes on every camera move and transition, risers (1-3 s) into reveals, sub-drops on twists, soft UI ticks on counters, room tone/ambience per location (city, rain, wind, crowd).
+- Foley for the hero: footsteps on the right surface, cloth rustle with the scarf, breath on effort.
+- Synthesised fresh with randomness (pitch, timing), spotted to exact frames, panned to where the action is, each kind of sound used sparingly. Nothing childish, no cartoon boings.
+- Mix: narration always clear on top (sidechain the bed under it), -14 LUFS, -1 dBTP.
 
 ## Ideas already made
 One line per film: date | slug | trait | title.
