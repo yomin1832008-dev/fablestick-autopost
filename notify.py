@@ -40,7 +40,8 @@ def main():
         return
     for folder in sorted(p for p in QUEUE.iterdir() if p.is_dir()):
         post_path, state_path = folder / "post.json", folder / "status.json"
-        if not post_path.exists() or not (folder / "video.mp4").exists():
+        parts = sorted(folder.glob("video.mp4.part*"))
+        if not post_path.exists() or not ((folder / "video.mp4").exists() or parts):
             continue
         state = json.loads(state_path.read_text()) if state_path.exists() else {}
         if state.get("issue"):
@@ -55,7 +56,9 @@ def main():
             f"**Goes live:** {when_text(cfg.get('post_after'))}",
             f"**Platforms:** {', '.join(cfg.get('platforms', []))}",
             "",
-            f"**Watch the reel:** {raw(folder / 'video.mp4')}",
+            (f"**Watch the reel:** {raw(folder / 'video.mp4')}" if not parts else
+             f"**Long video** in {len(parts)} parts (GitHub size limit). Watch the preview: "
+             + (raw(folder / 'preview.mp4') if (folder / 'preview.mp4').exists() else "no preview file")),
         ]
         if cover.exists():
             body += ["", f"![cover]({raw(cover)})"]
@@ -73,7 +76,8 @@ def main():
             "- `/fix what to change` to hold it and get a remade version",
             f"<!-- slug:{folder.name} -->",
         ]
-        number = gh.create_issue(f"[Reel] {yt.get('title') or folder.name}", "\n".join(body), ["reel"])
+        kind = "Long video" if cfg.get("meta", {}).get("format") == "long" else "Reel"
+        number = gh.create_issue(f"[{kind}] {yt.get('title') or folder.name}", "\n".join(body), ["reel"])
         state["issue"] = number
         state_path.write_text(json.dumps(state, indent=2) + "\n")
         print(f"[{folder.name}] preview issue #{number}")

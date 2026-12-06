@@ -14,6 +14,7 @@ import datetime as dt
 import json
 import os
 import shutil
+import tempfile
 import sys
 import time
 from pathlib import Path
@@ -105,7 +106,7 @@ def post_youtube(folder, cfg):
         "status": status,
     }
     client = youtube_client()
-    media = MediaFileUpload(str(folder / "video.mp4"), mimetype="video/mp4",
+    media = MediaFileUpload(str(video_file(folder)), mimetype="video/mp4",
                             chunksize=8 * 1024 * 1024, resumable=True)
     req = client.videos().insert(part="snippet,status", body=body, media_body=media)
     resp = None
@@ -195,6 +196,24 @@ def notify_done(state):
     gh.close(state["issue"])
 
 
+def video_file(folder):
+    """Path of the video to upload. Long videos are stored as video.mp4.part00, part01...
+    (GitHub's 100 MB file limit) and joined into a temp file outside the repo."""
+    single = folder / "video.mp4"
+    if single.exists():
+        return single
+    parts = sorted(folder.glob("video.mp4.part*"))
+    if not parts:
+        return None
+    joined = Path(tempfile.gettempdir()) / f"{folder.name}.mp4"
+    if not joined.exists():
+        with open(joined, "wb") as out:
+            for part in parts:
+                out.write(part.read_bytes())
+        log(f"[{folder.name}] joined {len(parts)} parts")
+    return joined
+
+
 def main():
     if not QUEUE.exists():
         log("No queue/ folder.")
@@ -206,7 +225,7 @@ def main():
         if cfg.get("approved") is not True:
             log(f"[{folder.name}] not approved yet")
             continue
-        if not (folder / "video.mp4").exists():
+        if video_file(folder) is None:
             log(f"[{folder.name}] video.mp4 missing, skipped")
             continue
         when = parse_time(cfg.get("post_after"))
@@ -243,6 +262,8 @@ def main():
                 shutil.rmtree(target)
             shutil.move(str(folder), str(target))
             (target / "video.mp4").unlink(missing_ok=True)
+            for part in target.glob("video.mp4.part*"):
+                part.unlink()
             notify_done(state)
             log(f"[{folder.name}] done, moved to posted/")
     return 1 if failures else 0
