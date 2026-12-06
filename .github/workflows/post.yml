@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - "queue/**"
+      - "state/concepts/**"
   workflow_dispatch:
 
 permissions:
@@ -58,7 +59,7 @@ jobs:
         run: |
           git config user.name "fablestick-bot"
           git config user.email "fablestickman@gmail.com"
-          git add -A queue posted || true
+          git add -A queue posted state || true
           if git diff --cached --quiet; then
             echo "Nothing to save"
           else

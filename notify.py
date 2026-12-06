@@ -35,7 +35,29 @@ def when_text(value):
     return f"{pk} Pakistan time (about {ny} New York)"
 
 
+def concepts():
+    """Long-form concept pitches: state/concepts/<id>.md -> one GitHub issue each."""
+    folder = ROOT / "state" / "concepts"
+    if not folder.exists():
+        return
+    issued_path = folder / "issued.json"
+    issued = json.loads(issued_path.read_text()) if issued_path.exists() else {}
+    for f in sorted(folder.glob("*.md")):
+        cid = f.stem
+        if cid in issued:
+            continue
+        text = f.read_text(encoding="utf-8").strip()
+        title = text.splitlines()[0].lstrip("# ").strip() if text else cid
+        body = (f"@{OWNER} new long-form concept.\n\n{text}\n\n---\n"
+                "The film is being made now. Reply `/stop` to cancel it or `/fix what to change` to steer it.\n"
+                f"<!-- concept:{cid} -->")
+        issued[cid] = gh.create_issue(f"[Concept] {title}", body, ["concept"])
+        print(f"concept {cid} -> issue #{issued[cid]}")
+    issued_path.write_text(json.dumps(issued, indent=2) + "\n")
+
+
 def main():
+    concepts()
     if not QUEUE.exists():
         return
     for folder in sorted(p for p in QUEUE.iterdir() if p.is_dir()):
