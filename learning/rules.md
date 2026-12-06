@@ -1,5 +1,7 @@
 # Fablestick production rules (read by every daily run)
 
+Also read learning/daily_report.md first: Gemini's fresh report on every video's numbers (updated each morning). Treat its "Do next" list as suggestions to test, and check them against our own rules before using them.
+
 Brand: Fablestick, English stickman stories across genres. Portrait 9:16 shorts for YouTube Shorts + Instagram Reels.
 Made with the `stickman-short-reels` skill. Never mix in the Urdu/Hindi cartoon style, voice or music.
 
