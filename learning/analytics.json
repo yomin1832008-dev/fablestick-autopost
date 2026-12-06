@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:08:50.858142+00:00",
+  "updated": "2026-12-06T19:33:17.028989+00:00",
   "posts": [
     {
       "slug": "2026-12-05-four-lines-tunnel",
@@ -9,12 +9,12 @@
       "slot": "morning",
       "posted_at": "2026-12-06T00:50:18.490764+00:00",
       "youtube": {
-        "viewCount": 727,
-        "likeCount": 8,
+        "viewCount": 1092,
+        "likeCount": 10,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 3,
+        "like_count": 11,
         "comments_count": 0
       }
     },
@@ -31,7 +31,24 @@
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 11,
+        "like_count": 13,
+        "comments_count": 0
+      }
+    },
+    {
+      "slug": "2026-12-06-patrick-window",
+      "topic": "Patrick the rabbit ignores the cabbage for 3 days because he is watching a tall thing in the window behind you; comment 'who is behind you at second 4' exposes it; it is no longer in the window",
+      "hook": "Patrick? Why won't you look?",
+      "genre": "horror",
+      "slot": "evening",
+      "posted_at": "2026-12-06T15:33:58.884605+00:00",
+      "youtube": {
+        "viewCount": 793,
+        "likeCount": 18,
+        "commentCount": 0
+      },
+      "instagram": {
+        "like_count": 8,
         "comments_count": 0
       }
     }
