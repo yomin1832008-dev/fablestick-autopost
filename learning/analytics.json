@@ -1,4 +1,39 @@
 {
-  "updated": "2026-12-05T04:17:15.722047+00:00",
-  "posts": []
+  "updated": "2026-12-06T04:08:50.858142+00:00",
+  "posts": [
+    {
+      "slug": "2026-12-05-four-lines-tunnel",
+      "topic": "Trapped in a flooded metro tunnel, counting days by sleeps; in darkness the body clock stretches so 4 sleeps were 11 days; watch stopped at 3:14 pays off at rescue",
+      "hook": "You've scratched four lines on this wall. Four days underground.",
+      "genre": "survival",
+      "slot": "morning",
+      "posted_at": "2026-12-06T00:50:18.490764+00:00",
+      "youtube": {
+        "viewCount": 727,
+        "likeCount": 8,
+        "commentCount": 0
+      },
+      "instagram": {
+        "like_count": 3,
+        "comments_count": 0
+      }
+    },
+    {
+      "slug": "2026-12-05-group-chat-bots",
+      "topic": "AI group-chat investment scam where every member is the same bot; the clue is one typo ('recieve') repeated by all 212 members",
+      "hook": "Two hundred and twelve people in this group are getting rich.",
+      "genre": "money",
+      "slot": "evening",
+      "posted_at": "2026-12-05T15:40:21.479839+00:00",
+      "youtube": {
+        "viewCount": 20,
+        "likeCount": 0,
+        "commentCount": 0
+      },
+      "instagram": {
+        "like_count": 11,
+        "comments_count": 0
+      }
+    }
+  ]
 }
