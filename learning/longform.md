@@ -29,3 +29,4 @@ Their format, in short:
 
 ## Ideas already made
 One line per film: date | slug | trait | title.
+2026-12-06 | hear-1000x | 1,000x hearing (heartbeats through walls; cost: no silence + hearing wears out; Mia's pipe-tap rhythm pays off under the rubble) | What If You Could Hear 1,000x Better?
