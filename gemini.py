@@ -49,61 +49,84 @@ def _version(name):
     return float(nums[0]) if nums else 0.0
 
 
-def pick(kind):
+PREFERRED = {
+    "text": ["gemini-3.1-flash", "gemini-3-flash", "gemini-2.5-flash"],
+    "image": ["gemini-3.1-flash-image", "gemini-3-pro-image", "gemini-2.5-flash-image"],
+}
+_working = {}
+
+
+def candidates(kind):
     env = os.environ.get("GEMINI_IMAGE_MODEL" if kind == "image" else "GEMINI_TEXT_MODEL")
     if env:
-        return env
+        return [env]
     names = _list_models()
     if kind == "image":
-        cands = [n for n in names if "image" in n and "gemini" in n and "preview" not in n] or \
-                [n for n in names if "image" in n and "gemini" in n]
-        cands.sort(key=lambda n: ("lite" in n, -_version(n), "pro" in n))
+        rest = [n for n in names if "image" in n and n.startswith("gemini")]
+        rest.sort(key=lambda n: ("preview" in n or "exp" in n, "lite" in n, -_version(n)))
     else:
-        bad = ("image", "tts", "audio", "live", "embedding", "lite", "nano", "gemma", "robotics", "computer")
-        cands = [n for n in names if n.startswith("gemini") and "flash" in n and not any(b in n for b in bad)]
-        cands.sort(key=lambda n: ("preview" in n or "exp" in n, -_version(n)))
-    if not cands:
+        bad = ("image", "tts", "audio", "live", "embedding", "nano", "gemma", "robotics", "computer", "think", "deep")
+        rest = [n for n in names if n.startswith("gemini") and "flash" in n and not any(b in n for b in bad)]
+        rest.sort(key=lambda n: ("preview" in n or "exp" in n, "lite" in n, -_version(n)))
+    pref = [n for n in PREFERRED[kind] if n in names]
+    out = pref + [n for n in rest if n not in pref]
+    if not out:
         raise RuntimeError(f"No Gemini {kind} model available for this key")
-    return cands[0]
+    return out[:4]
 
 
-def _post(model, body):
+def pick(kind):
+    return _working.get(kind) or candidates(kind)[0]
+
+
+def _post(model, body, timeout=150):
     print(f"gemini model: {model}", flush=True)
-    r = requests.post(f"{API}/models/{model}:generateContent", headers=_headers(), json=body, timeout=420)
+    r = requests.post(f"{API}/models/{model}:generateContent", headers=_headers(), json=body, timeout=timeout)
     if r.status_code >= 400:
         raise RuntimeError(f"Gemini {model} error {r.status_code}: {r.text[:300]}")
     return r.json()
 
 
+def _run(kind, body, alt_body=None):
+    """Try the candidate models in order until one answers."""
+    last = None
+    for model in ([_working[kind]] if kind in _working else []) + candidates(kind):
+        for b in (body, alt_body) if alt_body else (body,):
+            try:
+                data = _post(model, b)
+                _working[kind] = model
+                return data
+            except (requests.Timeout, requests.ConnectionError) as e:
+                last = e
+                print(f"{model} timed out, trying the next model", flush=True)
+                break
+            except RuntimeError as e:
+                last = e
+                if " 400" in str(e) and b is body and alt_body:
+                    continue  # retry same model with the simpler body
+                print(str(e)[:200], flush=True)
+                break
+    raise RuntimeError(f"all Gemini {kind} models failed: {last}")
+
+
 def text(prompt, as_json=False):
     gen = {"thinkingConfig": {"thinkingLevel": "low"}}
+    plain = {}
     if as_json:
-        gen["responseMimeType"] = "application/json"
-    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": gen}
-    model = pick("text")
-    try:
-        data = _post(model, body)
-    except RuntimeError as e:  # model without thinkingLevel support
-        if "400" not in str(e):
-            raise
-        gen.pop("thinkingConfig")
-        data = _post(model, body)
+        gen["responseMimeType"] = plain["responseMimeType"] = "application/json"
+    contents = [{"role": "user", "parts": [{"text": prompt}]}]
+    data = _run("text", {"contents": contents, "generationConfig": gen},
+                {"contents": contents, "generationConfig": plain})
     parts = data["candidates"][0]["content"]["parts"]
-    out = "".join(p.get("text", "") for p in parts)
+    out = "".join(p.get("text", "") for p in parts if not p.get("thought"))
     return json.loads(out) if as_json else out
 
 
 def image(prompt, aspect="9:16"):
-    body = {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": aspect}},
-    }
-    model = pick("image")
-    try:
-        data = _post(model, body)
-    except RuntimeError:  # older models do not take imageConfig
-        body["generationConfig"] = {"responseModalities": ["TEXT", "IMAGE"]}
-        data = _post(model, body)
+    contents = [{"role": "user", "parts": [{"text": prompt}]}]
+    data = _run("image",
+                {"contents": contents, "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": aspect}}},
+                {"contents": contents, "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]}})
     for part in data["candidates"][0]["content"]["parts"]:
         inline = part.get("inlineData") or part.get("inline_data")
         if inline and inline.get("data"):
