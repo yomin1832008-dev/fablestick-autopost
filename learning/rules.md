@@ -16,6 +16,7 @@ Made with the `stickman-short-reels` skill. Never mix in the Urdu/Hindi cartoon 
 - 2026-12-05 "212 people getting rich" (group-chat scam): YouTube 20 views in 7 h, only 25% stayed and 75% swiped away; Instagram 9 likes, 30 shares. The idea was shareable, but the opening lost people: a static phone screen full of small text, and a slow first line.
 - So from now on, the first second shows a big moving character or creature, ONE huge word or number, and a question. No phone UI or small text in the first 2 s. The first spoken line is under 2 s.
 - Broad, emotional topics (fear, mystery, animals, money shocks) beat niche explainers like scam awareness.
+- 2026-12-05 "four lines on the wall" (flooded tunnel survival): YouTube 727 views in about 3 h, 36x the scam reel. A concrete physical stake in line 1 plus a counter works. But 0 comments anywhere: end on a detail people need to point out or argue about ("did you see it?"), not only on a fact.
 
 ## Look and motion
 - No static screens (breathing camera, push-ins, moving elements). No jitter on text or elements.

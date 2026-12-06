@@ -1,0 +1,41 @@
+{
+  "approved": true,
+  "post_after": "2026-12-06T20:30:00+05:00",
+  "platforms": [
+    "youtube",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Patrick Won't Look at the Cabbage. Now I Know Why",
+    "description": "Patrick the rabbit has ignored his cabbage for three days and stares at the same dark window. Rewatch the first 10 seconds.\nAn original Fablestick stickman horror story inspired by the Patrick rabbit cabbage trend.\n\n#shorts #patrick #patrickrabbit #horrorstory #stickman",
+    "tags": [
+      "patrick",
+      "patrick rabbit",
+      "patrick the rabbit",
+      "rabbit cabbage",
+      "patrick cabbage",
+      "patrick meme",
+      "horror story",
+      "scary story",
+      "stickman animation",
+      "shorts",
+      "fablestick"
+    ],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "Did you spot it before second 4? Rewatch and tell me where it was.\n\nPatrick has ignored his cabbage for three days. The internet calls him a diva. He has been staring at the same dark window the whole time, and tonight you finally zoom in.\n\nAn original Fablestick horror story on the Patrick rabbit cabbage trend.\n\n#patrick #patrickrabbit #horrorstory #scarystories #stickmananimation"
+  },
+  "meta": {
+    "topic": "Patrick the rabbit ignores the cabbage for 3 days because he is watching a tall thing in the window behind you; comment 'who is behind you at second 4' exposes it; it is no longer in the window",
+    "genre": "horror",
+    "hook": "Patrick? Why won't you look?",
+    "first_frame": "Big fluffy rabbit Patrick in a night room, huge word PATRICK? popping in, your hand with a cabbage leaf sliding in, faint figure in the window",
+    "length_s": 52.2,
+    "why": "Patrick the rabbit (cabbage) meme re-went viral on TikTok from 18 Nov 2026 (meme.com, knowyourmeme); Usama's brief; original story using only generic ingredients, no meme audio, real owner not depicted",
+    "tactics": "first-1.5s creature + huge word + spoken question; trend search words in title; hidden second-watch figure for comments; kinetic words, day/views/likes counters, whip-pan cuts, glitch reveals, parallax foreground, glowing eyes; silence before reveal; clean final image",
+    "score": "idea 9.0/10 after 6 rounds, script 8.8/10 after 6 rounds, render QA 9.0/10 (render 2)",
+    "slot": "evening"
+  }
+}
