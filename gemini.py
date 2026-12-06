@@ -66,13 +66,14 @@ def candidates(kind):
         rest.sort(key=lambda n: ("preview" in n or "exp" in n, "lite" in n, -_version(n)))
     else:
         bad = ("image", "tts", "audio", "live", "embedding", "nano", "gemma", "robotics", "computer", "think", "deep")
+        # lite models sort last but stay as a fast fallback
         rest = [n for n in names if n.startswith("gemini") and "flash" in n and not any(b in n for b in bad)]
         rest.sort(key=lambda n: ("preview" in n or "exp" in n, "lite" in n, -_version(n)))
     pref = [n for n in PREFERRED[kind] if n in names]
     out = pref + [n for n in rest if n not in pref]
     if not out:
         raise RuntimeError(f"No Gemini {kind} model available for this key")
-    return out[:4]
+    return out[:8]
 
 
 def pick(kind):
@@ -88,12 +89,16 @@ def _post(model, body, timeout=150):
 
 
 def _run(kind, body, alt_body=None):
-    """Try the candidate models in order until one answers."""
+    """Try the candidate models in order until one answers. Busy models (429/503) get two retries."""
+    import time
     last = None
-    for model in ([_working[kind]] if kind in _working else []) + candidates(kind):
-        for b in (body, alt_body) if alt_body else (body,):
+    order = ([_working[kind]] if kind in _working else []) + candidates(kind)
+    for model in dict.fromkeys(order):
+        bodies = [body] + ([alt_body] if alt_body else [])
+        i, tries = 0, 0
+        while i < len(bodies):
             try:
-                data = _post(model, b)
+                data = _post(model, bodies[i], timeout=120)
                 _working[kind] = model
                 return data
             except (requests.Timeout, requests.ConnectionError) as e:
@@ -102,9 +107,15 @@ def _run(kind, body, alt_body=None):
                 break
             except RuntimeError as e:
                 last = e
-                if " 400" in str(e) and b is body and alt_body:
-                    continue  # retry same model with the simpler body
-                print(str(e)[:200], flush=True)
+                msg = str(e)
+                if (" 503" in msg or " 429" in msg) and tries < 2:
+                    tries += 1
+                    time.sleep(20 * tries)
+                    continue
+                if " 400" in msg and i + 1 < len(bodies):
+                    i += 1
+                    continue
+                print(msg[:160], flush=True)
                 break
     raise RuntimeError(f"all Gemini {kind} models failed: {last}")
 
