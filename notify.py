@@ -61,7 +61,14 @@ def main():
              + (raw(folder / 'preview.mp4') if (folder / 'preview.mp4').exists() else "no preview file")),
         ]
         if cover.exists():
-            body += ["", f"![cover]({raw(cover)})"]
+            body += ["", "**Cover (from the video):**", f"![cover]({raw(cover)})"]
+        cover_ai = folder / "cover_ai.jpg"
+        if cover_ai.exists():
+            body += ["", "**AI cover option (Gemini)** - reply `/cover ai` to use this one instead:",
+                     f"![cover ai]({raw(cover_ai)})"]
+        changed = state.get("gemini", {}).get("changed") if isinstance(state.get("gemini"), dict) else None
+        if changed:
+            body += ["", f"Gemini improved the {' and '.join(changed)} (original kept in post.json meta)."]
         if meta:
             body += ["", f"**Topic:** {meta.get('topic', '')}",
                      f"**Why this topic:** {meta.get('why', '')}",
@@ -74,6 +81,7 @@ def main():
             "Reply to this email (or comment here) with:",
             "- `/stop` to hold it",
             "- `/fix what to change` to hold it and get a remade version",
+            "- `/cover ai` to use the Gemini cover",
             f"<!-- slug:{folder.name} -->",
         ]
         kind = "Long video" if cfg.get("meta", {}).get("format") == "long" else "Reel"

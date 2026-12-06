@@ -18,8 +18,9 @@ def main():
     if comment["user"]["login"].lower() != os.environ["GITHUB_REPOSITORY_OWNER"].lower():
         return
     first = comment["body"].strip().splitlines()[0].strip() if comment["body"].strip() else ""
+    cover_cmd = re.match(r"^/?cover\s+ai\b", first, re.I)
     m = re.match(r"^/?(stop|fix)\b[:\s-]*(.*)$", first, re.I)
-    if not m:
+    if not m and not cover_cmd:
         return
     action, note = m.group(1).lower(), m.group(2).strip()
     slug = re.search(r"<!-- slug:(.+?) -->", issue.get("body") or "")
@@ -30,6 +31,15 @@ def main():
     post_path = folder / "post.json"
     if not post_path.exists():
         gh.comment(issue["number"], "This post is not in the queue any more (it may already be posted).")
+        return
+    if cover_cmd:
+        ai = folder / "cover_ai.jpg"
+        if not ai.exists():
+            gh.comment(issue["number"], "There is no AI cover for this post.")
+            return
+        (folder / "cover.jpg").replace(folder / "cover_engine.jpg") if (folder / "cover.jpg").exists() else None
+        ai.replace(folder / "cover.jpg")
+        gh.comment(issue["number"], "Done: the Gemini cover will be used.")
         return
     cfg = json.loads(post_path.read_text())
     cfg["approved"] = False
