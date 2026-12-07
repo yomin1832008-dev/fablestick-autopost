@@ -61,6 +61,11 @@ Return JSON: {{"titles":[{{"text":"","score":0}}], "captions":[{{"text":"","scor
         if best.get("score", 0) > data.get("current_caption_score", 10):
             meta["original_caption"] = ig["caption"]
             ig["caption"] = clean_caption(best["text"])
+            # keep hashtags: if the new caption has fewer than 3, reuse the original's tags
+            if len(re.findall(r"#\w+", ig["caption"])) < 3:
+                orig_tags = re.findall(r"#\w+", meta["original_caption"])[:5]
+                if orig_tags:
+                    ig["caption"] = ig["caption"].rstrip() + "\n\n" + " ".join(orig_tags)
             changed.append("caption")
     return changed
 
