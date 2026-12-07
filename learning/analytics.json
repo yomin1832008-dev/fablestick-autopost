@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:56:10.991831+00:00",
+  "updated": "2026-12-07T04:29:17.950738+00:00",
   "posts": [
     {
       "slug": "2026-12-05-four-lines-tunnel",
@@ -9,12 +9,12 @@
       "slot": "morning",
       "posted_at": "2026-12-06T00:50:18.490764+00:00",
       "youtube": {
-        "viewCount": 1092,
+        "viewCount": 1099,
         "likeCount": 10,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 11,
+        "like_count": 14,
         "comments_count": 0
       }
     },
@@ -31,7 +31,7 @@
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 13,
+        "like_count": 14,
         "comments_count": 0
       }
     },
@@ -43,12 +43,29 @@
       "slot": "evening",
       "posted_at": "2026-12-06T15:33:58.884605+00:00",
       "youtube": {
-        "viewCount": 881,
-        "likeCount": 18,
+        "viewCount": 1175,
+        "likeCount": 19,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 8,
+        "like_count": 13,
+        "comments_count": 0
+      }
+    },
+    {
+      "slug": "2026-12-07-last-canary",
+      "topic": "Last shift before canaries retire (Dec 1986): canary goes quiet, new analog CO detector reads zero; you get 12 men up the ladder; twist: the detector never had batteries",
+      "hook": "Why did the canary stop singing?",
+      "genre": "history/survival",
+      "slot": "morning",
+      "posted_at": "2026-12-07T00:49:19.173700+00:00",
+      "youtube": {
+        "viewCount": 287,
+        "likeCount": 6,
+        "commentCount": 0
+      },
+      "instagram": {
+        "like_count": 3,
         "comments_count": 0
       }
     }

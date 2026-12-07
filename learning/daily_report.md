@@ -1,22 +1,26 @@
-# Daily report (2026-12-06, by Gemini)
+# Daily report (2026-12-07, by Gemini)
 
 ## Numbers today
+| Video slug | Slot / Posted at | YouTube (Views / Likes / Comments) | Instagram (Likes / Comments) |
+|---|---|---|---|
+| `four-lines-tunnel` | morning (2026-12-06 00:50) | 1,099 / 10 / 0 | 14 / 0 |
+| `group-chat-bots` | evening (2026-12-05 15:40) | 20 / 0 / 0 | 14 / 0 |
+| `patrick-window` | evening (2026-12-06 15:33) | 1,175 / 19 / 0 | 13 / 0 |
+| `last-canary` | morning (2026-12-07 00:49) | 287 / 6 / 0 *(under 24h: ~6-8h old)* | 3 / 0 *(under 24h)* |
 
-| Video | YouTube | Instagram | Posted At (UTC) |
-| :--- | :--- | :--- | :--- |
-| four-lines-tunnel | 1,092 views / 10 likes / 0 comments | 11 likes / 0 comments | 2026-12-06 00:50 |
-| group-chat-bots | 20 views / 0 likes / 0 comments | 13 likes / 0 comments | 2026-12-05 15:40 |
-| patrick-window (<24h) | 881 views / 18 likes / 0 comments | 8 likes / 0 comments | 2026-12-06 15:33 |
+*(Note: IG views/shares missing from JSON feed).*
 
 ## What worked and why
-- **Visceral hooks & trending topics**: `patrick-window` (881 YT views in ~2.5h) and `four-lines-tunnel` (1,092 YT views) blew past niche money content.
-- **Visual first-frame tactic**: `patrick-window` achieved the highest like ratio on YouTube (18 likes / 881 views) using big visual character motion, trend framing, and immediate spoken questions.
+- **Character + question hooks**: `patrick-window` (1,175 views, 19 likes) and `four-lines-tunnel` (1,099 views) prove high-stakes visceral hooks ("Patrick? Why won't you look?", scratch marks) massively outperform abstract explainers.
+- **Animal + horror framing**: Patrick hit channel-high YouTube views (1,175) and likes (19) at 52.2s by leveraging a creature visual in frame one and subtle creepiness.
+- **Consistent Instagram baseline**: The top three videos all plateaued at 13–14 IG likes regardless of genre or slot, showing steady organic core reach.
 
 ## What failed and why
-- **Zero comment conversion**: 0 comments across all videos on both platforms despite hidden visual details (`patrick-window`) and watch-twist mechanics (`four-lines-tunnel`).
-- **Niche text topics**: `group-chat-bots` stalled permanently at 20 YT views due to a static phone screen UI opening.
+- **Zero comments across all videos (0/4)**: Explicit rewatch tactics ("who is behind you at second 4", canary debate) failed to generate a single comment on either platform.
+- **Niche/abstract topics die on YT**: `group-chat-bots` flatlined permanently at 20 views due to its UI-heavy, low-urgency opening.
+- **Slow start on `last-canary`**: Only 287 views so far; while under 24h old, the historical premise may lack the immediate visceral threat of Patrick or the tunnel.
 
 ## Do next
-1. **Focus on horror/survival genres**: Drop financial/UI explainers and stick to broad, high-stakes visual narratives.
-2. **On-screen comment triggers**: Put explicit visual callouts (e.g., "Tell us: did you spot it at sec 4?") directly into the video text, not just captions.
-3. **Fix Instagram hook pacing**: Test visual foreground elements targeted at IG feed scrolling to lift stagnant IG likes (8–13 range).
+1. **Aggressive pinned comment CTA**: Drop the subtle in-video easter eggs and pin a direct, polarising A/B question in the comments within 60 seconds of posting to force the first reply.
+2. **Double down on creature/survival dread**: Shelve tech/money explainers; produce only primal survival or eerie entity scripts with a visible creature in the opening 1.5 seconds.
+3. **Format first frames for split-second readability**: Keep the huge text overlay ("PATRICK?", "SILENT?") and immediate spoken question, which drove both 1k+ view videos.
