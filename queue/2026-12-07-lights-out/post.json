@@ -1,0 +1,46 @@
+{
+  "approved": true,
+  "post_after": "2026-12-07T20:30:00+05:00",
+  "platforms": [
+    "youtube",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Why Does She Unplug Everyone's Christmas Lights?",
+    "description": "Every night one more house on your street goes dark, and everyone blames the old woman at number nine. Tonight you catch her at your plug.\nA Fablestick stickman horror story. Who turned the lights back on? Check the window at 0:03.\n\n#shorts #horrorstory #christmaslights #scarystories #stickman",
+    "tags": [
+      "christmas lights",
+      "horror story",
+      "scary story",
+      "creepy neighbor",
+      "christmas horror",
+      "animated horror",
+      "stickman animation",
+      "stickman story",
+      "shorts",
+      "fablestick"
+    ],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "Who turned the lights back on? Look at the upstairs window at second 3, then tell me what you saw.\n\nEvery night one more house on your street goes dark, and everyone blames the old woman at number nine. Tonight you catch her at your plug, and she says one thing: it follows the lights.\n\n#christmashorror #scarystories #creepystory #horrorshorts #stickmananimation"
+  },
+  "meta": {
+    "cycle": "SHT-2026-12-07-A",
+    "topic": "Old woman unplugs the street's Christmas lights because a tall thing follows the lights; houses 4 and 6 kept theirs on and are empty; you pull your plug, it slides off the roof; the plug is still in your hand but your lights come back on, a tall shape in your upstairs window (planted at 0:03)",
+    "genre": "horror",
+    "hook": "Why does she unplug the lights?",
+    "first_frame": "Old woman yanking a plug from an outdoor socket on a brick porch, sparks, Christmas bulbs dying, huge red WHY? pop",
+    "length_s": 44.2,
+    "lever": "hook (question + creature) and comments (on-screen 'did you see the window?' detail)",
+    "experiment": "EXP-01/QUESTION (post 1 of 3)",
+    "arena_score": "43/50",
+    "review_score": "84/100",
+    "tiktok_caption": "She unplugs every Christmas light on the street. Now I know why. Check the upstairs window at 0:03 #christmashorror #scarystory #horrortok #stickman #creepy",
+    "facebook_caption": "Every night one more house on your street goes dark, and everyone blames the old woman at number nine. Tonight you catch her at your plug. Look at the upstairs window at 0:03 and tell me who turned the lights back on.",
+    "slot": "evening",
+    "why": "Patrick (question + creature in frame 1) is our best short (1,175 YT views); Christmas-lights 'Grandma Grinch' was in this week's weird news (iHeart 4 Dec); 0 comments on all 4 reels so far, so a hidden window detail is planted at 0:03 and asked about on screen",
+    "score": "armqa 0; -14.1 LUFS, -0.8 dBTP; no freeze/black; 10 frames checked"
+  }
+}

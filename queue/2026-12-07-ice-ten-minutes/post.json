@@ -1,0 +1,46 @@
+{
+  "approved": true,
+  "post_after": "2026-12-08T05:30:00+05:00",
+  "platforms": [
+    "youtube",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "You Fall Through the Ice. You Have 10 Minutes (1-10-1 Rule)",
+    "description": "The ice breaks and the water is zero degrees. One minute to control your breathing, ten minutes before your arms stop working, one hour before you pass out.\nA Fablestick stickman survival story built on the real 1-10-1 cold water rule. Did you spot the picks in the first second?\n\n#shorts #survival #icesafety #coldwater #stickman",
+    "tags": [
+      "fall through ice",
+      "1-10-1 rule",
+      "ice safety",
+      "cold water shock",
+      "ice picks",
+      "survival story",
+      "ice fishing",
+      "stickman animation",
+      "shorts",
+      "fablestick"
+    ],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "Did you spot the ice picks in the first second? Most people miss them.\n\nThe ice breaks and the water is zero degrees. One minute to control your breathing, ten minutes before your arms stop working, one hour before you pass out. That's the real 1-10-1 rule.\n\nSend this to the friend who goes ice fishing.\n\n#icesafety #icefishing #coldwatershock #survivalstory #stickmananimation"
+  },
+  "meta": {
+    "cycle": "SHT-2026-12-07-B",
+    "topic": "You fall through lake ice: the 1-10-1 cold water rule on a live timer; the ice in front snaps twice; you turn back the way you came but it's smooth; the ice picks the bait-shop man hung on your neck (visible from frame 1) get you out; roll, don't stand, until the ice turns white",
+    "genre": "survival",
+    "hook": "You have ten minutes.",
+    "first_frame": "Hero chest-deep in a hole in the ice, splash, red ice picks on a cord at his neck, huge 10:00 timer pop",
+    "length_s": 57.5,
+    "lever": "hook (number) + live counter; comments and sends (spot the picks, real safety rule)",
+    "experiment": "EXP-01/NUMBER (post 1 of 3)",
+    "arena_score": "44/50",
+    "review_score": "86/100",
+    "tiktok_caption": "You fall through the ice. You have 10 minutes. Did you spot the picks in the first second? #icesafety #survival #1101rule #icefishing #stickman",
+    "facebook_caption": "The ice breaks and the water is zero degrees. You have ten minutes before your arms stop working. This is the real 1-10-1 rule, and the thing that saves you is visible in the first second. Did you spot it?",
+    "slot": "morning",
+    "why": "Tunnel (number + physical stake + counter) did 1,099 YT views; winter season; real, checkable survival rule (1-10-1, ice picks, go back the way you came, roll away) makes it sendable",
+    "score": "armqa 0; -14.1 LUFS, -0.9 dBTP; no freeze/black; 15 frames checked"
+  }
+}

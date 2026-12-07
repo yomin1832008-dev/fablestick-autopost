@@ -19,6 +19,7 @@ Made with the `stickman-short-reels` skill. Never mix in the Urdu/Hindi cartoon 
 - So from now on, the first second shows a big moving character or creature, ONE huge word or number, and a question. No phone UI or small text in the first 2 s. The first spoken line is under 2 s.
 - Broad, emotional topics (fear, mystery, animals, money shocks) beat niche explainers like scam awareness.
 - 2026-12-05 "four lines on the wall" (flooded tunnel survival): YouTube 727 views in about 3 h, 36x the scam reel. A concrete physical stake in line 1 plus a counter works. But 0 comments anywhere: end on a detail people need to point out or argue about ("did you see it?"), not only on a fact.
+- 2026-12-07 after 4 reels: question + creature in frame 1 (Patrick, 1,175 YT) and number + physical stake (tunnel, 1,099) both beat the 693 median; a dated historical setup (canary, 287 at ~4 h) starts slower. Comments are still 0 on all 4, so every reel now ends with an on-screen comment trigger tied to a planted detail ("DID YOU SEE THE WINDOW?"), not only a caption ask. EXP-01 now tests QUESTION vs NUMBER as the first spoken line.
 
 ## Look and motion
 - No static screens (breathing camera, push-ins, moving elements). No jitter on text or elements.

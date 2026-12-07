@@ -1,1 +1,59 @@
-{"shorts": {}, "longform": {}, "medians": {}, "experiment": null, "reserve": 0}
+{
+ "updated": "2026-12-07T11:40:00+05:00",
+ "shorts": {
+  "cycles": [
+   {
+    "id": "SHT-2026-12-07-A",
+    "phase": "8/10 queued",
+    "slug": "2026-12-07-lights-out",
+    "slot": "2026-12-07T20:30:00+05:00",
+    "genre": "horror",
+    "winner": "Why does she unplug the lights? (43/50)",
+    "fallback": "Why is the snowman closer every morning? (41/50)",
+    "revision": 1,
+    "review": "PASS 84/100",
+    "issues": []
+   },
+   {
+    "id": "SHT-2026-12-07-B",
+    "phase": "8/10 queued",
+    "slug": "2026-12-07-ice-ten-minutes",
+    "slot": "2026-12-08T05:30:00+05:00",
+    "genre": "survival",
+    "winner": "You have ten minutes: 1-10-1 rule (44/50)",
+    "fallback": "Eight seconds: lightning 30-30 rule (38/50)",
+    "revision": 2,
+    "review": "PASS 86/100",
+    "issues": []
+   }
+  ],
+  "posted": 4
+ },
+ "longform": {
+  "queued": "2026-12-09-long-hear-1000x"
+ },
+ "medians": {
+  "shorts_yt_views": 693,
+  "shorts_ig_likes": 13.5,
+  "shorts_comments": 0,
+  "n": 4,
+  "hold_3s": null,
+  "watch_pct": null,
+  "lf_views": null,
+  "lf_avd": null,
+  "lf_ctr": null
+ },
+ "experiment": {
+  "id": "EXP-01",
+  "variable": "first spoken line",
+  "arms": {
+   "QUESTION": [
+    "2026-12-07-lights-out"
+   ],
+   "NUMBER": [
+    "2026-12-07-ice-ten-minutes"
+   ]
+  }
+ },
+ "reserve": 0
+}
