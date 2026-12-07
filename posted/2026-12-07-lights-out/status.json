@@ -13,8 +13,9 @@
     "at": "2026-12-07T15:41:33.094715+00:00"
   },
   "instagram": {
-    "ok": false,
-    "error": "Instagram API error on me/assigned_instagram_accounts: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'ApbLlPcah1kjFXtzvj5-mkL'}",
-    "tries": 2
+    "ok": true,
+    "link": "https://www.instagram.com/reel/DgqDO7PMlTP/",
+    "id": "18122736149054070",
+    "at": "2026-12-07T18:16:24.494750+00:00"
   }
 }
