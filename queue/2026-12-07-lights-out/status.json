@@ -14,7 +14,7 @@
   },
   "instagram": {
     "ok": false,
-    "error": "Instagram API error on me/assigned_instagram_accounts: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'AyEGw9czUxZAZNYaVs2qJUN'}",
-    "tries": 1
+    "error": "Instagram API error on me/assigned_instagram_accounts: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'ASvKnFHWR_OKYrTeVbHVHho'}",
+    "tries": 2
   }
 }
