@@ -1,0 +1,43 @@
+{
+  "approved": false,
+  "platforms": [
+    "youtube",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Why Is the Snowman Getting Closer Every Night?",
+    "description": "You built him at the far end of the garden. Every morning he's closer to your back door, and there are no footprints in the snow.\nA Fablestick stickman horror story. Did you count the buttons on the coat?\n\n#shorts #horrorstory #snowman #scarystories #stickman",
+    "tags": [
+      "snowman",
+      "snowman horror",
+      "horror story",
+      "scary story",
+      "winter horror",
+      "animated horror",
+      "stickman animation",
+      "shorts",
+      "fablestick"
+    ],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "Count the buttons on the coat at 0:18. Then count them again at the end.\n\nYou built him at the far end of the garden. Every morning he's closer, and the snow around him has no footprints. Not even yours.\n\n#snowmanhorror #winterhorror #scarystories #creepystory #stickmananimation"
+  },
+  "meta": {
+    "cycle": "SHT-2026-12-07-R",
+    "topic": "Snowman moves closer every morning with no footprints; you watch from the kitchen, blink at 3 a.m., he's at the glass; he melts at sunrise; the puddle has four coal buttons and your coat by the door is missing one (coat shows 4 buttons at 0:18)",
+    "genre": "horror",
+    "hook": "Why is the snowman getting closer?",
+    "first_frame": "Snowman close-up in a night garden, snow falling, huge red CLOSER? pop",
+    "length_s": 41.3,
+    "lever": "hook (question + creature) + rewatch detail (coat buttons)",
+    "experiment": "none (reserve)",
+    "arena_score": "41/50",
+    "review_score": "82/100",
+    "tiktok_caption": "Why is the snowman closer every morning? Count the coat buttons at 0:18 #snowman #scarystory #horrortok #winter #stickman",
+    "facebook_caption": "You built him at the far end of the garden. Every morning he's closer, and there are no footprints in the snow. Count the buttons on the coat at 0:18, then again at the end.",
+    "slot": "reserve",
+    "score": "armqa 0; -14.1 LUFS, -0.9 dBTP; no freeze/black; 11 frames checked"
+  }
+}

@@ -51,3 +51,8 @@ REVIEW: SHT-2026-12-07-B v1
 - HARD CHECKS: all PASS (same list as A); armqa 0 after one fix loop (turn-around hand rest pose over-reach and old man's reach, fixed in phase 6); -14.1 LUFS, -0.9 dBTP; no freeze/black; 15 frames looked at.
 - SCORE 86/100: hook 19, story 13, motion 16, visual 9, voice 13, audio 8, pack 8. Weak spots: flashback characters stand very close; the climb is stylised.
 - VERDICT: PASS. Queued: queue/2026-12-07-ice-ten-minutes (2026-12-08 05:30 +05:00).
+
+### SHT-2026-12-07-R (RESERVE bank, horror)
+- RESERVE held 0 of 2, so the runner-up of cycle A was made and banked: "Why is the snowman getting closer?" (41/50). Planted detail: the coat by the kitchen door has 4 buttons at 0:18 and 3 at the end; the melted puddle has 4 coal buttons.
+- Critic notes: Story Nerd "the puddle's eye coal could confuse the count" (accepted: only the 4 buttons and the carrot are in the puddle). Algorithm "41 s is short" (accepted as is: inside the 30-45 s Shorts range).
+- REVIEW v1: all hard checks PASS, armqa 0, -14.1 LUFS, -0.9 dBTP, no freeze/black, 11 frames looked at. SCORE 82/100 (hook 17, story 13, motion 15, visual 9, voice 13, audio 7, pack 8; weak spot: the Sunday shot has no hero in it). PASS, banked in RESERVE/snowman-buttons (approved false, no slot).
