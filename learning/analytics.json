@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:29:17.950738+00:00",
+  "updated": "2026-12-08T04:21:07.643742+00:00",
   "posts": [
     {
       "slug": "2026-12-05-four-lines-tunnel",
@@ -9,12 +9,12 @@
       "slot": "morning",
       "posted_at": "2026-12-06T00:50:18.490764+00:00",
       "youtube": {
-        "viewCount": 1099,
-        "likeCount": 10,
+        "viewCount": 1291,
+        "likeCount": 13,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 14,
+        "like_count": 15,
         "comments_count": 0
       }
     },
@@ -26,12 +26,12 @@
       "slot": "evening",
       "posted_at": "2026-12-05T15:40:21.479839+00:00",
       "youtube": {
-        "viewCount": 20,
+        "viewCount": 22,
         "likeCount": 0,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 14,
+        "like_count": 15,
         "comments_count": 0
       }
     },
@@ -43,12 +43,29 @@
       "slot": "evening",
       "posted_at": "2026-12-06T15:33:58.884605+00:00",
       "youtube": {
-        "viewCount": 1175,
+        "viewCount": 1227,
         "likeCount": 19,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 13,
+        "like_count": 15,
+        "comments_count": 0
+      }
+    },
+    {
+      "slug": "2026-12-07-ice-ten-minutes",
+      "topic": "You fall through lake ice: the 1-10-1 cold water rule on a live timer; the ice in front snaps twice; you turn back the way you came but it's smooth; the ice picks the bait-shop man hung on your neck (visible from frame 1) get you out; roll, don't stand, until the ice turns white",
+      "hook": "You have ten minutes.",
+      "genre": "survival",
+      "slot": "morning",
+      "posted_at": "2026-12-08T00:56:28.540594+00:00",
+      "youtube": {
+        "viewCount": 572,
+        "likeCount": 15,
+        "commentCount": 0
+      },
+      "instagram": {
+        "like_count": 8,
         "comments_count": 0
       }
     },
@@ -60,12 +77,29 @@
       "slot": "morning",
       "posted_at": "2026-12-07T00:49:19.173700+00:00",
       "youtube": {
-        "viewCount": 287,
-        "likeCount": 6,
+        "viewCount": 361,
+        "likeCount": 5,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 3,
+        "like_count": 4,
+        "comments_count": 0
+      }
+    },
+    {
+      "slug": "2026-12-07-lights-out",
+      "topic": "Old woman unplugs the street's Christmas lights because a tall thing follows the lights; houses 4 and 6 kept theirs on and are empty; you pull your plug, it slides off the roof; the plug is still in your hand but your lights come back on, a tall shape in your upstairs window (planted at 0:03)",
+      "hook": "Why does she unplug the lights?",
+      "genre": "horror",
+      "slot": "evening",
+      "posted_at": "2026-12-07T18:16:24.494750+00:00",
+      "youtube": {
+        "viewCount": 1209,
+        "likeCount": 21,
+        "commentCount": 0
+      },
+      "instagram": {
+        "like_count": 7,
         "comments_count": 0
       }
     }
