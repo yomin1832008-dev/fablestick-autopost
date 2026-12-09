@@ -1,26 +1,27 @@
-# Daily report (2026-12-07, by Gemini)
+# Daily report (2026-12-09, by Gemini)
 
 ## Numbers today
-| Video slug | Slot / Posted at | YouTube (Views / Likes / Comments) | Instagram (Likes / Comments) |
-|---|---|---|---|
-| `four-lines-tunnel` | morning (2026-12-06 00:50) | 1,099 / 10 / 0 | 14 / 0 |
-| `group-chat-bots` | evening (2026-12-05 15:40) | 20 / 0 / 0 | 14 / 0 |
-| `patrick-window` | evening (2026-12-06 15:33) | 1,175 / 19 / 0 | 13 / 0 |
-| `last-canary` | morning (2026-12-07 00:49) | 287 / 6 / 0 *(under 24h: ~6-8h old)* | 3 / 0 *(under 24h)* |
 
-*(Note: IG views/shares missing from JSON feed).*
+| Video (Slug) | YT Views / Likes / Comments | IG Likes / Comments | Posted At |
+| :--- | :--- | :--- | :--- |
+| `2026-12-05-four-lines-tunnel` | 1,290 / 13 / 0 | 15 / 0 | 2026-12-06 00:50 |
+| `2026-12-05-group-chat-bots` | 24 / 0 / 0 | 15 / 0 | 2026-12-05 15:40 |
+| `2026-12-06-patrick-window` | 1,296 / 19 / 0 | 15 / 0 | 2026-12-06 15:33 |
+| `2026-12-07-last-canary` | 368 / 5 / 0 | 4 / 0 | 2026-12-07 00:49 |
+| `2026-12-07-lights-out` | 1,223 / 23 / 0 | 23 / 0 | 2026-12-07 18:16 |
+| `2026-12-07-ice-ten-minutes` | 1,006 / 30 / 0 | 19 / 0 | 2026-12-08 00:56 |
+
+*(Note: IG views/shares/reach are missing from the dataset. `ice-ten-minutes` is <24 h old but already past 1k views).*
 
 ## What worked and why
-- **Character + question hooks**: `patrick-window` (1,175 views, 19 likes) and `four-lines-tunnel` (1,099 views) prove high-stakes visceral hooks ("Patrick? Why won't you look?", scratch marks) massively outperform abstract explainers.
-- **Animal + horror framing**: Patrick hit channel-high YouTube views (1,175) and likes (19) at 52.2s by leveraging a creature visual in frame one and subtle creepiness.
-- **Consistent Instagram baseline**: The top three videos all plateaued at 13–14 IG likes regardless of genre or slot, showing steady organic core reach.
+- **Horror + Creature Opening:** `patrick-window` (1,296 views) and `lights-out` (1,223 views, channel-high 23 IG likes) prove evening horror with a question hook ("Why won't you look?", "Why does she unplug the lights?") and high-contrast first-frame figures drives consistent 1.2k+ views.
+- **Physical Survival Stakes + Counters:** `four-lines-tunnel` (1,290 views) and `ice-ten-minutes` (1,006 views, channel-high 30 YT likes) confirm that countdown timers ("You have ten minutes") and visceral stakes convert strongly in the morning slot.
 
 ## What failed and why
-- **Zero comments across all videos (0/4)**: Explicit rewatch tactics ("who is behind you at second 4", canary debate) failed to generate a single comment on either platform.
-- **Niche/abstract topics die on YT**: `group-chat-bots` flatlined permanently at 20 views due to its UI-heavy, low-urgency opening.
-- **Slow start on `last-canary`**: Only 287 views so far; while under 24h old, the historical premise may lack the immediate visceral threat of Patrick or the tunnel.
+- **Engagement Conversion (0 Comments Across All 6 Videos):** Planting clues ("at 0:03") and asking caption questions completely failed to generate comments on YouTube or Instagram.
+- **Historical Setup & Static Openings:** `last-canary` stalled at 368 views (weak historical context setup), while `group-chat-bots` remains dead at 24 views (niche topic, static phone text hook).
 
 ## Do next
-1. **Aggressive pinned comment CTA**: Drop the subtle in-video easter eggs and pin a direct, polarising A/B question in the comments within 60 seconds of posting to force the first reply.
-2. **Double down on creature/survival dread**: Shelve tech/money explainers; produce only primal survival or eerie entity scripts with a visible creature in the opening 1.5 seconds.
-3. **Format first frames for split-second readability**: Keep the huge text overlay ("PATRICK?", "SILENT?") and immediate spoken question, which drove both 1k+ view videos.
+1. **Force an explicit on-screen visual poll or debate in the final 3 seconds** (e.g., "Did you see X? Yes / No in the comments") to break the 0-comment plateau.
+2. **Double down exclusively on visceral Survival (morning) and Creature Horror (evening)**; retire historical/niche explainer concepts.
+3. **Keep urgent hooks under 5 words paired with high-motion frames** (replicate `ice-ten-minutes` timer pop and `patrick-window` creature reveal).
