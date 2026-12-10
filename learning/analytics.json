@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:43:39.359132+00:00",
+  "updated": "2026-12-10T18:09:57.517257+00:00",
   "posts": [
     {
       "slug": "2026-12-05-four-lines-tunnel",
@@ -14,7 +14,7 @@
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 15,
+        "like_count": 16,
         "comments_count": 0
       }
     },
@@ -31,7 +31,7 @@
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 15,
+        "like_count": 16,
         "comments_count": 0
       }
     },
@@ -43,12 +43,12 @@
       "slot": "evening",
       "posted_at": "2026-12-06T15:33:58.884605+00:00",
       "youtube": {
-        "viewCount": 1296,
+        "viewCount": 1305,
         "likeCount": 19,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 15,
+        "like_count": 16,
         "comments_count": 0
       }
     },
@@ -60,12 +60,12 @@
       "slot": "morning",
       "posted_at": "2026-12-08T00:56:28.540594+00:00",
       "youtube": {
-        "viewCount": 1006,
+        "viewCount": 1239,
         "likeCount": 30,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 19,
+        "like_count": 21,
         "comments_count": 0
       }
     },
@@ -77,12 +77,12 @@
       "slot": "morning",
       "posted_at": "2026-12-07T00:49:19.173700+00:00",
       "youtube": {
-        "viewCount": 368,
+        "viewCount": 370,
         "likeCount": 5,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 4,
+        "like_count": 5,
         "comments_count": 0
       }
     },
@@ -94,14 +94,28 @@
       "slot": "evening",
       "posted_at": "2026-12-07T18:16:24.494750+00:00",
       "youtube": {
-        "viewCount": 1223,
+        "viewCount": 1225,
         "likeCount": 23,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 23,
+        "like_count": 24,
         "comments_count": 0
       }
+    },
+    {
+      "slug": "2026-12-09-long-hear-1000x",
+      "topic": "Hearing 1,000x sharper for 7 days: party tricks, poker heartbeats, penalty saves, a cracked bridge cable, insomnia and hearing loss, a garage collapse where he finds the last survivor (Mia, the girl upstairs) by her pipe-tap rhythm and loses the gift saving her",
+      "hook": "You wake up at three a.m. to a heartbeat. It isn't yours.",
+      "genre": null,
+      "slot": null,
+      "posted_at": "2026-12-10T05:10:51.414372+00:00",
+      "youtube": {
+        "viewCount": 0,
+        "likeCount": 0,
+        "commentCount": 0
+      },
+      "instagram": {}
     }
   ]
 }
