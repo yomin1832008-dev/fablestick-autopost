@@ -1,33 +1,28 @@
-# Daily report (2026-12-10, by Gemini)
+# Daily report (2026-12-11, by Gemini)
 
 ## Numbers today
 
-| Video Slug | Slot | Posted At (UTC) | YouTube Views / Likes / Comments | Instagram Likes / Comments |
-| :--- | :--- | :--- | :--- | :--- |
-| `2026-12-05-group-chat-bots` | evening | 2026-12-05 15:40 | 24 / 0 / 0 | 16 / 0 |
-| `2026-12-05-four-lines-tunnel` | morning | 2026-12-06 00:50 | 1,290 / 13 / 0 | 16 / 0 |
-| `2026-12-06-patrick-window` | evening | 2026-12-06 15:33 | 1,305 / 19 / 0 | 16 / 0 |
-| `2026-12-07-last-canary` | morning | 2026-12-07 00:49 | 370 / 5 / 0 | 5 / 0 |
-| `2026-12-07-lights-out` | evening | 2026-12-07 18:16 | 1,225 / 23 / 0 | 24 / 0 |
-| `2026-12-07-ice-ten-minutes` | morning | 2026-12-08 00:56 | 1,239 / 30 / 0 | 21 / 0 |
-| `2026-12-09-long-hear-1000x` | N/A | 2026-12-10 05:10 | 0 / 0 / 0 *(Too early)* | N/A |
+| Video (Slug) | Format / Genre | YT Views | YT Likes | IG Likes | Comments (YT/IG) | Posted At |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `group-chat-bots` | Short / Money | 24 | 0 | 16 | 0 / 0 | 2026-12-05 15:40 |
+| `four-lines-tunnel` | Short / Survival | 1,290 | 13 | 16 | 0 / 0 | 2026-12-06 00:50 |
+| `patrick-window` | Short / Horror | 1,306 | 19 | 16 | 0 / 0 | 2026-12-06 15:33 |
+| `last-canary` | Short / Hist-Surv | 371 | 5 | 5 | 0 / 0 | 2026-12-07 00:49 |
+| `lights-out` | Short / Horror | 1,225 | 23 | 25 | 0 / 0 | 2026-12-07 18:16 |
+| `ice-ten-minutes` | Short / Survival | 1,237 | 30 | 21 | 0 / 0 | 2026-12-08 00:56 |
+| `long-hear-1000x` | Long (502s) / Sci-Fi | 2 | 1 | N/A | 0 / N/A | 2026-12-10 05:10* |
 
-*Note: Instagram reach, views, shares, and saves data are missing from the raw payload.*
+*\*`long-hear-1000x` posted <24h ago; too early to judge. Note: IG views/shares are missing from data.*
 
 ## What worked and why
-
-- **Survival & Horror genres consistently cross 1.2k+ views on YouTube:** `patrick-window` (1,305), `four-lines-tunnel` (1,290), `ice-ten-minutes` (1,239), and `lights-out` (1,225) all broke the 1.2k ceiling. 
-- **High-urgency, short-timeframe hooks:** Hooks with short countdowns or immediate physical peril (`ice-ten-minutes` - 30 YT likes; `patrick-window` - 19 YT likes) drive the highest engagement.
-- **Visual anchors in frame 1:** Visual elements like ice picks (`ice-ten-minutes`), a rabbit/creature (`patrick-window`), or dynamic action (`lights-out`) instantly capture viewer focus better than text alone.
+- **Survival & Horror genres hit the ~1.2k–1.3k ceiling:** `patrick-window` (1,306), `four-lines-tunnel` (1,290), `ice-ten-minutes` (1,237), and `lights-out` (1,225) lead YouTube views.
+- **Urgent stakes + visible counters/clues convert engagement:** `ice-ten-minutes` delivered the channel-best 30 YT likes (2.4% like rate) using an immediate physical timer hook ("You have ten minutes") and an instant visual setup (picks on neck at frame 1). `lights-out` led Instagram engagement (25 likes) via an immediate creature hook and visual question prompt.
 
 ## What failed and why
-
-- **Niche/Historical Survival flop:** `last-canary` (370 views) fell far short of modern survival topics, likely due to a slower setup required for historical context (1986 setting).
-- **Static explainer hooks:** `group-chat-bots` remains stranded at 24 views due to text-heavy opening UI with no immediate motion or visual threat.
-- **Zero comments across all short videos:** Caption-based calls to action fail completely. Placing "did you spot it" prompts solely in captions or titles yields 0 total comments across the board.
+- **0 total comments across all shorts:** Despite planting visual clues (`patrick-window`, `lights-out`) and caption CTAs, viewers did not comment on either platform.
+- **Historical setups & static topics flatline:** `group-chat-bots` stalled at 24 views (niche explainer, static phone UI). `last-canary` severely lagged the other survival shorts at 371 views; the 1986 setting and bird premise lacked the immediate personal jeopardy of falling through ice or being trapped in a flooded tunnel.
 
 ## Do next
-
-1. **Move "Spot the Detail" prompts ON-SCREEN:** Put visual prompts (e.g., "Did you see who turned it back on?") directly on the video screen in the final frames instead of relying on the caption.
-2. **Double down on Modern Survival & Horror:** Phase out historical niche settings and focus strictly on immediate, relatable physical threats (drowning/ice, isolated spaces, home invasion/creatures).
-3. **Enforce visual motion in the first 1.5 seconds:** Ensure every frame 1 has an animated character, creature, or high-contrast countdown pop—never static text or phone interfaces.
+1. **Force comments with an explicit on-screen freeze/poll:** Put the prompt directly inside the video animation in the final 3 seconds (e.g., split screen: "Did you spot X at 0:03? Yes / No") instead of relying on captions.
+2. **Double down on visceral, present-tense survival & horror:** Retire historical and financial explainer scripts; stick strictly to immediate physical jeopardy featuring counters/timers under 60 seconds.
+3. **Audit Long-form distribution:** Analyze click-through rate (CTR) and average view duration for `long-hear-1000x` once past 48 hours to diagnose the 2-view start.
