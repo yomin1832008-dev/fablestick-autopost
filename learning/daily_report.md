@@ -1,26 +1,29 @@
-# Daily report (2026-12-18, by Gemini)
+# Daily report (2026-12-19, by Gemini)
 
 ## Numbers today
 
-| Video | Posted at | YouTube | Instagram |
-| :--- | :--- | :--- | :--- |
-| **four-lines-tunnel** (survival, AM) | 2026-12-06 | 1,290 views, 13 likes | 16 likes |
-| **group-chat-bots** (money, PM) | 2026-12-05 | 24 views, 0 likes | 16 likes |
-| **patrick-window** (horror, PM) | 2026-12-06 | 1,318 views, 19 likes | 16 likes |
-| **ice-ten-minutes** (survival, AM) | 2026-12-08 | 1,237 views, 30 likes | 21 likes |
-| **last-canary** (history, AM) | 2026-12-07 | 373 views, 5 likes | 5 likes |
-| **lights-out** (horror, PM) | 2026-12-07 | 1,226 views, 23 likes | 25 likes |
-| **long-hear-1000x** (long-form) | 2026-12-10 | 114 views, 3 likes | N/A |
+| Video | Format / Genre | YT Views | YT Likes | IG Likes | Comments (YT/IG) | Posted |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `group-chat-bots` | Short / Money | 24 | 0 | 16 | 0 / 0 | 2026-12-05 |
+| `four-lines-tunnel`| Short / Survival | 1,290 | 13 | 16 | 0 / 0 | 2026-12-06 |
+| `patrick-window` | Short / Horror | 1,320 | 19 | 16 | 0 / 0 | 2026-12-06 |
+| `last-canary` | Short / History-Surv | 373 | 5 | 5 | 0 / 0 | 2026-12-07 |
+| `lights-out` | Short / Horror | 1,226 | 23 | 25 | 0 / 0 | 2026-12-07 |
+| `ice-ten-minutes` | Short / Survival | 1,237 | 30 | 21 | 0 / 0 | 2026-12-08 |
+| `long-hear-1000x` | Long (502s) / Sci-Fi | 114 | 3 | N/A | 0 / N/A | 2026-12-10 |
+
+*(Note: IG views/shares missing from data; `long-hear-1000x` is under 24 h old, too early to judge).*
 
 ## What worked and why
-- **Survival + Horror hooks**: *Patrick* (1,318 YT views), *Four Lines* (1,290), *Ice* (1,237), and *Lights Out* (1,226) all crossed 1.2k views on YouTube. High-stakes survival rules and visual horror creatures consistently draw traffic.
-- **Urgency + Live timers**: *Ice* achieved our highest engagement rate yet (30 YT likes, 21 IG likes) driven by a concrete countdown ("You have ten minutes") and an actionable safety topic.
+- **Horror & direct Survival hooks hit the ~1.2k–1.3k YT view ceiling consistently:** `patrick-window` (1,320), `four-lines-tunnel` (1,290), `ice-ten-minutes` (1,237), and `lights-out` (1,226).
+- **Tight survival rules + countdowns drive the highest engagement:** `ice-ten-minutes` generated the most YT likes (30) via a high-urgency hook ("You have ten minutes"), on-screen live timer, and a checkable utility rule (1-10-1).
+- **First-frame creature/intruder questions:** `patrick-window` and `lights-out` (25 IG likes, channel best) prove character/threat + immediate question ("Why does she unplug the lights?") stops the scroll.
 
 ## What failed and why
-- **Niche/Historical premises**: *Last Canary* stalled at 373 views (3x lower than survival/horror), showing historical settings require too much setup to hold short-form attention. *Group Chat* remains dead (24 views).
-- **Zero comments across all reels**: 0 comments on every single Short/Reel posted so far. Caption-only calls-to-action ("Check second 3") are being completely ignored by viewers.
+- **Zero comments across all 7 videos:** Captions and planted background clues (e.g., upstairs window at 0:03) failed to generate a single comment on YouTube or Instagram.
+- **Niche/historical setups stall:** `last-canary` plateaued at 373 views (1986 historical framing lacked immediate personal stakes) and `group-chat-bots` died at 24 views (static text/explainer).
 
 ## Do next
-1. **Put the comment ask directly ON-SCREEN**: Render comment prompts inside the visual end-card/glitch frames rather than relying on description captions.
-2. **Double down on Survival & Horror**: Focus shorts exclusively on high-urgency survival rules (like *Ice*) or creature-question hooks (like *Patrick*). Drop niche historical/money topics.
-3. **Incorporate countdowns/counters**: Use visible counters/timers in the first frame to boost viewer retention and likes.
+1. **Force an explicit on-screen visual A/B question in the final 3 seconds** (e.g., giant text: *"Did you see him at 0:03? Yes or No"*) to break the 0-comment plateau.
+2. **Double down on high-stakes visceral survival and horror**; eliminate historical preambles and abstract tech/finance topics.
+3. **Keep the `<60s` Shorts formula:** First-frame countdown/clock, immediate spoken threat, and an on-body survival item planted in frame 1.
