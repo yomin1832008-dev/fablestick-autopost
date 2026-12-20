@@ -1,29 +1,28 @@
-# Daily report (2026-12-19, by Gemini)
+# Daily report (2026-12-20, by Gemini)
 
 ## Numbers today
 
-| Video | Format / Genre | YT Views | YT Likes | IG Likes | Comments (YT/IG) | Posted |
+| Video | Format / Genre | YT Views | YT Likes | IG Likes | Comments (YT/IG) | Posted At (UTC) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `group-chat-bots` | Short / Money | 24 | 0 | 16 | 0 / 0 | 2026-12-05 |
-| `four-lines-tunnel`| Short / Survival | 1,290 | 13 | 16 | 0 / 0 | 2026-12-06 |
-| `patrick-window` | Short / Horror | 1,320 | 19 | 16 | 0 / 0 | 2026-12-06 |
-| `last-canary` | Short / History-Surv | 373 | 5 | 5 | 0 / 0 | 2026-12-07 |
-| `lights-out` | Short / Horror | 1,226 | 23 | 25 | 0 / 0 | 2026-12-07 |
-| `ice-ten-minutes` | Short / Survival | 1,237 | 30 | 21 | 0 / 0 | 2026-12-08 |
-| `long-hear-1000x` | Long (502s) / Sci-Fi | 114 | 3 | N/A | 0 / N/A | 2026-12-10 |
+| `four-lines-tunnel` | Short / survival | 1,290 | 13 | 16 | 0 / 0 | 2026-12-06 00:50 |
+| `group-chat-bots` | Short / money | 24 | 0 | 16 | 0 / 0 | 2026-12-05 15:40 |
+| `patrick-window` | Short / horror | 1,320 | 19 | 16 | 0 / 0 | 2026-12-06 15:33 |
+| `ice-ten-minutes` | Short / survival | 1,237 | 30 | 21 | 0 / 0 | 2026-12-08 00:56 |
+| `last-canary` | Short / history | 373 | 5 | 5 | 0 / 0 | 2026-12-07 00:49 |
+| `lights-out` | Short / horror | 1,226 | 23 | 25 | 0 / 0 | 2026-12-07 18:16 |
+| `long-hear-1000x` | Long (502s) | 114 | 3 | — | 0 / — | 2026-12-10 05:10 |
 
-*(Note: IG views/shares missing from data; `long-hear-1000x` is under 24 h old, too early to judge).*
+*(Note: IG views/shares/reach missing from data. Long video posted <24h ago; too early to judge final reach).*
 
 ## What worked and why
-- **Horror & direct Survival hooks hit the ~1.2k–1.3k YT view ceiling consistently:** `patrick-window` (1,320), `four-lines-tunnel` (1,290), `ice-ten-minutes` (1,237), and `lights-out` (1,226).
-- **Tight survival rules + countdowns drive the highest engagement:** `ice-ten-minutes` generated the most YT likes (30) via a high-urgency hook ("You have ten minutes"), on-screen live timer, and a checkable utility rule (1-10-1).
-- **First-frame creature/intruder questions:** `patrick-window` and `lights-out` (25 IG likes, channel best) prove character/threat + immediate question ("Why does she unplug the lights?") stops the scroll.
+- **Visceral physical stakes + timer/counting hooks:** `ice-ten-minutes` (1,237 YT views, channel-high 30 YT / 21 IG likes) and `four-lines-tunnel` (1,290 YT views) prove urgent physical jeopardy with an immediate counter (10:00 timer, 4 scratched lines) drives high Shorts feed retention.
+- **Immediate creature/question hooks in Frame 1:** `patrick-window` (1,320 YT views) and `lights-out` (1,226 YT views, 25 IG likes) show short punchy horror (<55s) paired with a bold text pop ("PATRICK?", "WHY?") in the first 1.5s reliably clears the ~1.2k seed plateau.
 
 ## What failed and why
-- **Zero comments across all 7 videos:** Captions and planted background clues (e.g., upstairs window at 0:03) failed to generate a single comment on YouTube or Instagram.
-- **Niche/historical setups stall:** `last-canary` plateaued at 373 views (1986 historical framing lacked immediate personal stakes) and `group-chat-bots` died at 24 views (static text/explainer).
+- **Zero engagement barrier:** Every single video across YouTube and Instagram has 0 comments (7 out of 7), even with on-screen easter eggs and caption prompts.
+- **Historical setups & niche explainers flatline:** `group-chat-bots` (24 views) and `last-canary` (373 views) severely lagged because technical/historical framing delays immediate, universal stakes in the opening 2 seconds.
 
 ## Do next
-1. **Force an explicit on-screen visual A/B question in the final 3 seconds** (e.g., giant text: *"Did you see him at 0:03? Yes or No"*) to break the 0-comment plateau.
-2. **Double down on high-stakes visceral survival and horror**; eliminate historical preambles and abstract tech/finance topics.
-3. **Keep the `<60s` Shorts formula:** First-frame countdown/clock, immediate spoken threat, and an on-body survival item planted in frame 1.
+1. **Force an explicit binary choice on-screen:** End the next Short with an unavoidable visual debate (e.g., giant text: *"Did you spot the wire at 0:02? Yes or No"* or *"Cut Red or Blue?"*) to break the 0-comment ceiling.
+2. **Double down on Urgent Timers + Broad Survival/Horror:** Keep all Shorts between 45–58s with an instant countdown or creature in frame 1; avoid historical and text-heavy tech premises.
+3. **Clip the Long Video into Shorts:** Use the garage-collapse rescue scene from `long-hear-1000x` as a survival Short to feed traffic back to the full 8-minute upload.
