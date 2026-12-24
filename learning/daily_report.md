@@ -1,27 +1,29 @@
-# Daily report (2026-12-23, by Gemini)
+# Daily report (2026-12-24, by Gemini)
 
 ## Numbers today
 
-| Video | YouTube | Instagram | Posted at |
-| :--- | :--- | :--- | :--- |
-| **four-lines-tunnel** (survival) | 1,290 views / 13 likes / 0 comments | 16 likes / 0 comments | 2026-12-06 |
-| **group-chat-bots** (money) | 24 views / 0 likes / 0 comments | 16 likes / 0 comments | 2026-12-05 |
-| **patrick-window** (horror) | 1,322 views / 19 likes / 0 comments | 15 likes / 0 comments | 2026-12-06 |
-| **ice-ten-minutes** (survival) | 1,237 views / 30 likes / 0 comments | 21 likes / 0 comments | 2026-12-08 (<24h) |
-| **last-canary** (history) | 373 views / 5 likes / 0 comments | 5 likes / 0 comments | 2026-12-07 |
-| **lights-out** (horror) | 1,226 views / 23 likes / 0 comments | 25 likes / 0 comments | 2026-12-07 |
-| **long-hear-1000x** (long) | 114 views / 3 likes / 0 comments | — | 2026-12-10 (<24h) |
+| Video | Format / Slot | YT Views (Likes / Comm) | IG Likes (Comm) | Posted At |
+| :--- | :--- | :--- | :--- | :--- |
+| `group-chat-bots` | Short / Evening | 24 (0 / 0) | 16 (0) | 2026-12-05 15:40 |
+| `four-lines-tunnel` | Short / Morning | 1,290 (13 / 0) | 16 (0) | 2026-12-06 00:50 |
+| `patrick-window` | Short / Evening | 1,325 (19 / 0) | 15 (0) | 2026-12-06 15:33 |
+| `last-canary` | Short / Morning | 373 (5 / 0) | 5 (0) | 2026-12-07 00:49 |
+| `lights-out` | Short / Evening | 1,226 (23 / 0) | 25 (0) | 2026-12-07 18:16 |
+| `ice-ten-minutes` | Short / Morning | 1,238 (30 / 0) | 21 (0) | 2026-12-08 00:56 |
+| `long-hear-1000x` | Long (502s) / — | 114 (3 / 0) | *N/A (not posted)* | 2026-12-10 05:10 |
+
+*(Note: IG views/reach/shares are missing from data for all posts. Long-form video is <24h old).*
 
 ## What worked and why
-- **Broad survival/horror with high-stakes hooks**: Shorts with a physical timer/counter or an immediate visual creature hook (`patrick-window`, `ice-ten-minutes`, `four-lines-tunnel`, `lights-out`) reliably hit 1.2k+ views on YouTube.
-- **Engagement lever on `ice-ten-minutes`**: Yielded 30 YT likes (channel record) due to a direct number hook ("You have ten minutes") paired with an actionable, visible object in frame 1 (red ice picks).
-- **Morning slot consistency**: Morning survival posts (`four-lines-tunnel`, `ice-ten-minutes`) hit 1.2k views consistently.
+- **Visceral physical survival & horror consistently hit the ~1.2k–1.3k ceiling**: `patrick-window` (1,325), `four-lines-tunnel` (1,290), `ice-ten-minutes` (1,238), and `lights-out` (1,226) prove audiences react to immediate physical stakes (timer/drowning/darkness/threat).
+- **Hard countdowns drive the highest engagement**: `ice-ten-minutes` generated our best YT like ratio (30 likes) via a high-urgency, number-led hook ("You have ten minutes") paired with visible frame-1 stakes (red ice picks + timer).
+- **Visual creature hooks win on Instagram**: `lights-out` (25 likes) and `ice-ten-minutes` (21 likes) drove account-high IG likes by showing dynamic action in the opening frame (sparking plugs, ice plunging).
 
 ## What failed and why
-- **Niche/Historical premises**: `last-canary` plateaued at 373 views; historical setup dilutes the first 2 seconds compared to visceral modern survival.
-- **Zero comments across all channels**: Caption call-to-actions fail completely. Viewers ignore the text description.
+- **Zero comments across all 7 videos**: Planted details ("find the picks", "look at the window") and caption questions are completely failing to convert viewers into commenters.
+- **Premise-heavy / niche topics stall**: `last-canary` flatlined at 373 views and `group-chat-bots` died at 24 views. Historical context and UI explainer setups create high swipe-away rates compared to universal fears.
 
 ## Do next
-1. **On-screen comment triggers**: Put visual "did you spot X?" prompts directly inside the video overlay in the final 3 seconds, not in the caption.
-2. **Prioritize immediate physical stakes**: Stick to survival/horror topics featuring explicit live counters, visual timers, or immediate creature threats in frame 1.
-3. **Phased long-form evaluation**: Allow `long-hear-1000x` a full 48–72 hours to gather data before modifying long-video formats.
+1. **Force the comment trigger on-screen**: End the next Short with an explicit, high-contrast visual challenge/question baked into the final 2 seconds of the video, not hidden in the caption.
+2. **Double down on high-stakes physical survival with a timer**: Standardize the `ice-ten-minutes` formula (universal threat + immediate countdown overlay in frame 1 + rule of thumb).
+3. **Drop niche setup hooks entirely**: Ban historical setups and small-text explainers; ensure frame 1 features an immediate character action, an urgent question, or a visible creature.
