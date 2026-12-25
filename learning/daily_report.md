@@ -1,29 +1,29 @@
-# Daily report (2026-12-24, by Gemini)
+# Daily report (2026-12-25, by Gemini)
 
 ## Numbers today
 
-| Video | Format / Slot | YT Views (Likes / Comm) | IG Likes (Comm) | Posted At |
-| :--- | :--- | :--- | :--- | :--- |
-| `group-chat-bots` | Short / Evening | 24 (0 / 0) | 16 (0) | 2026-12-05 15:40 |
-| `four-lines-tunnel` | Short / Morning | 1,290 (13 / 0) | 16 (0) | 2026-12-06 00:50 |
-| `patrick-window` | Short / Evening | 1,325 (19 / 0) | 15 (0) | 2026-12-06 15:33 |
-| `last-canary` | Short / Morning | 373 (5 / 0) | 5 (0) | 2026-12-07 00:49 |
-| `lights-out` | Short / Evening | 1,226 (23 / 0) | 25 (0) | 2026-12-07 18:16 |
-| `ice-ten-minutes` | Short / Morning | 1,238 (30 / 0) | 21 (0) | 2026-12-08 00:56 |
-| `long-hear-1000x` | Long (502s) / — | 114 (3 / 0) | *N/A (not posted)* | 2026-12-10 05:10 |
+| Video | Format / Genre | Posted At | YouTube (V / L / C) | Instagram (L / C) |
+|---|---|---|---|---|
+| `group-chat-bots` | Short / Money | 2026-12-05 15:40 | 24 / 0 / 0 | 16 / 0 |
+| `four-lines-tunnel` | Short / Survival | 2026-12-06 00:50 | 1,290 / 13 / 0 | 16 / 0 |
+| `patrick-window` | Short / Horror | 2026-12-06 15:33 | 1,323 / 19 / 0 | 15 / 0 |
+| `last-canary` | Short / History | 2026-12-07 00:49 | 373 / 5 / 0 | 5 / 0 |
+| `lights-out` | Short / Horror | 2026-12-07 18:16 | 1,226 / 23 / 0 | 25 / 0 |
+| `ice-ten-minutes` | Short / Survival | 2026-12-08 00:56 | 1,238 / 30 / 0 | 21 / 0 |
+| `long-hear-1000x`* | Long (502s) / Sci-Fi | 2026-12-10 05:10 | 114 / 3 / 0 | N/A |
 
-*(Note: IG views/reach/shares are missing from data for all posts. Long-form video is <24h old).*
+*\*`long-hear-1000x` posted <24h ago; too early to judge final performance. IG views/reach/shares are missing from data.*
 
 ## What worked and why
-- **Visceral physical survival & horror consistently hit the ~1.2k–1.3k ceiling**: `patrick-window` (1,325), `four-lines-tunnel` (1,290), `ice-ten-minutes` (1,238), and `lights-out` (1,226) prove audiences react to immediate physical stakes (timer/drowning/darkness/threat).
-- **Hard countdowns drive the highest engagement**: `ice-ten-minutes` generated our best YT like ratio (30 likes) via a high-urgency, number-led hook ("You have ten minutes") paired with visible frame-1 stakes (red ice picks + timer).
-- **Visual creature hooks win on Instagram**: `lights-out` (25 likes) and `ice-ten-minutes` (21 likes) drove account-high IG likes by showing dynamic action in the opening frame (sparking plugs, ice plunging).
+- **Horror & Survival at 44–58s reliably break ~1.2k–1.3k YT views**: `patrick-window` (1,323), `four-lines-tunnel` (1,290), `ice-ten-minutes` (1,238), and `lights-out` (1,226). 
+- **High-urgency first frames + timers drive peak likes**: `ice-ten-minutes` hit channel-high 30 YT likes via an immediate visual stake (chest-deep in ice hole, red picks, 10:00 timer pop). `lights-out` led Instagram (25 likes) using dynamic action + sparks + "WHY?" in frame 1.
+- Both morning and evening slots support ~1.2k+ views if the hook features physical jeopardy or a creature.
 
 ## What failed and why
-- **Zero comments across all 7 videos**: Planted details ("find the picks", "look at the window") and caption questions are completely failing to convert viewers into commenters.
-- **Premise-heavy / niche topics stall**: `last-canary` flatlined at 373 views and `group-chat-bots` died at 24 views. Historical context and UI explainer setups create high swipe-away rates compared to universal fears.
+- **Zero comments across all videos (0/7)**: Planted clues ("check window at 0:03", spot the picks) failed entirely to spark discussion because viewer prompts remain passive.
+- **Niche concepts & historical setups stall out**: `last-canary` (373 views) underperformed other survival topics by 70% due to an indirect 1986 historical setup, while `group-chat-bots` flatlined (24 views) on static text.
 
 ## Do next
-1. **Force the comment trigger on-screen**: End the next Short with an explicit, high-contrast visual challenge/question baked into the final 2 seconds of the video, not hidden in the caption.
-2. **Double down on high-stakes physical survival with a timer**: Standardize the `ice-ten-minutes` formula (universal threat + immediate countdown overlay in frame 1 + rule of thumb).
-3. **Drop niche setup hooks entirely**: Ban historical setups and small-text explainers; ensure frame 1 features an immediate character action, an urgent question, or a visible creature.
+1. **Force on-screen polling for comments**: Add an explicit A/B dilemma card in the final 3 seconds (e.g., "Would you trust the bird or the meter?") rather than relying on subtle Easter eggs.
+2. **Double down on immediate physical survival hooks**: Stick strictly to universal stakes (timer countdowns, cold water, isolation) with visible peril in frame 1; cut historical/tech explainer premises.
+3. **Adapt long-form pacing**: For long videos like `long-hear-1000x`, test packaging key scene clips as teaser Shorts directly driving to the full video to overcome the 114-view baseline.
