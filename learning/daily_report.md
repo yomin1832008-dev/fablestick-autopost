@@ -1,29 +1,26 @@
-# Daily report (2026-12-26, by Gemini)
+# Daily report (2026-12-27, by Gemini)
 
 ## Numbers today
 
-| Video | Format / Genre | Posted At | YouTube (V / L / C) | Instagram (L / C) |
-|---|---|---|---|---|
-| `group-chat-bots` | Short / Money | 2026-12-05 15:40 | 24 / 0 / 0 | 16 / 0 |
-| `four-lines-tunnel` | Short / Survival | 2026-12-06 00:50 | 1,290 / 13 / 0 | 16 / 0 |
-| `patrick-window` | Short / Horror | 2026-12-06 15:33 | 1,323 / 19 / 0 | 15 / 0 |
-| `last-canary` | Short / History-Survival | 2026-12-07 00:49 | 373 / 5 / 0 | 5 / 0 |
-| `lights-out` | Short / Horror | 2026-12-07 18:16 | 1,226 / 23 / 0 | 24 / 0 |
-| `ice-ten-minutes` | Short / Survival | 2026-12-08 00:56 | 1,238 / 30 / 0 | 20 / 0 |
-| `long-hear-1000x` | Long (502s) / Sci-Fi | 2026-12-10 05:10 | 114 / 3 / 0 | *(N/A)* |
-
-*(Note: IG views/shares missing from data; `long-hear-1000x` posted <24h ago, too early to fully judge).*
+| Video | Slot | YouTube (Views / Likes / Comments) | Instagram Likes | Posted At (UTC) |
+| :--- | :--- | :--- | :--- | :--- |
+| `four-lines-tunnel` | morning | 1,290 / 13 / 0 | 16 | 2026-12-06 00:50 |
+| `group-chat-bots` | evening | 25 / 0 / 0 | 16 | 2026-12-05 15:40 |
+| `patrick-window` | evening | 1,323 / 19 / 0 | 15 | 2026-12-06 15:33 |
+| `ice-ten-minutes` | morning | 1,238 / 30 / 0 | 20 | 2026-12-08 00:56 (under 24h) |
+| `last-canary` | morning | 373 / 5 / 0 | 5 | 2026-12-07 00:49 |
+| `lights-out` | evening | 1,232 / 23 / 0 | 24 | 2026-12-07 18:16 |
+| `long-hear-1000x` | long | 114 / 3 / 0 | N/A | 2026-12-10 05:10 (under 24h) |
 
 ## What worked and why
-- **Immediate physical stakes & time counters:** `ice-ten-minutes` (1,238 YT, highest likes: 30 YT / 20 IG) and `four-lines-tunnel` (1,290 YT) prove survival hooks with concrete clocks ("You have ten minutes", "Four days underground") maximize early retention.
-- **Creature/Question openings in frame 1:** `patrick-window` (1,323 YT) and `lights-out` (1,226 YT, 23 YT / 24 IG likes) show short punchy spoken questions combined with visual threats reliably break ~1.2k–1.3k views on YouTube.
+* **Physical survival rules & horror hooks hit 1.2k+ YT views consistently:** `patrick-window` (1.3k), `four-lines-tunnel` (1.2k), `ice-ten-minutes` (1.2k), and `lights-out` (1.2k) all perform in the top tier.
+* **Urgent numbers & time-limit stakes drive engagement:** `ice-ten-minutes` set a channel high for likes (30 YT, 20 IG) within hours due to the explicit countdown rule ("10 minutes", "1-10-1 rule") and immediate high-contrast visual (ice picks at neck frame 1).
 
 ## What failed and why
-- **Zero comments platform-wide (0 on every post):** Passive captions and subtle visual easter eggs ("look at the window") completely fail to generate UGC engagement.
-- **Abstract/Historical hooks stall early:** `last-canary` flatlined at 373 YT views; historical 1986 context adds setup friction compared to direct second-person urgency.
-- **Niche explainers:** `group-chat-bots` remains dead at 24 YT views due to low-urgency phone UI framing.
+* **Niche history/period setup underperforms broad survival/horror:** `last-canary` plateaued at 373 views—historical setup delays the immediate punch of modern survival hooks.
+* **0 comments across ALL videos:** Caption prompts ("look at second 3", "who is behind you") are completely ignored by viewers on both YT Shorts and IG Reels.
 
 ## Do next
-1. **Force on-screen comment triggers:** Display a direct 2-second on-screen text prompt with a split-second binary choice or debate (e.g., *"Would you roll left or run?"*) rather than relying on the caption.
-2. **Double down on universal physical survival & horror:** Retain the 45–58s sweet spot; drop historical setup premises and tech-scam topics entirely.
-3. **Open with immediate high-contrast character danger:** Every video must start with an immediate physical stake (hazard or entity) and large kinetic text within frame 1 (0.0s–1.0s).
+1. **Put the comment prompt directly ON-SCREEN:** Render text overlays during the final 3 seconds asking the question visually instead of burying it in the caption.
+2. **Double down on high-stake countdown survival:** Prioritize topics with explicit physical timers, clear rules, and high-contrast visual tools shown in frame 1 (e.g., cold water, quicksand, fire).
+3. **Avoid historic/period premises for Shorts:** Stick strictly to immediate, relatable modern survival or visual horror hooks; save complex setups for long-form.
